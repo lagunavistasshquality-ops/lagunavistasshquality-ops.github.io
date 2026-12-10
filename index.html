@@ -391,11 +391,11 @@ dialog#qr::backdrop{background:rgba(10,28,66,.6);backdrop-filter:blur(3px)}
     <div class="hcards">
       <div class="hcard">
         <div class="ic" style="background:var(--gold)"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div>
-        <div><h3 style="color:var(--sand)" data-i18n="cardSmsTitle">GSTC Sustainability Management (SMS)</h3><p data-i18n="cardSmsDesc">Active water &amp; energy metering, zero-idle electric club car fleet, single-use plastic reduction, and Ras Mohamed / Nabq Protected Area partnership.</p></div>
+        <div><h3 style="color:var(--sand)" data-i18n="cardSmsTitle">GSTC Sustainability Management (SMS)</h3><p data-i18n="cardSmsDesc">Monthly water and energy metering, a single-use plastic reduction programme and protection of the coral reef next to our beach.</p></div>
       </div>
       <div class="hcard">
-        <div class="ic" style="background:#059669"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
-        <div><h3 style="color:#A7F3D0" data-i18n="cardEvTitle">Complimentary 24/7 EV Charging Station</h3><p data-i18n="cardEvDesc">Guests driving electric vehicles enjoy free 24/7 on-site charging, complemented by shared airport transfers and zero-emission resort club cars.</p></div>
+        <div class="ic" style="background:#059669"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-3 4.5-6 7.8-6 11a6 6 0 0012 0c0-3.2-3-6.5-6-11z"/></svg></div>
+        <div><h3 style="color:#A7F3D0" data-i18n="cardEvTitle">Treated Water for Our Gardens</h3><p data-i18n="cardEvDesc">All hotel wastewater is treated in our own licensed treatment plant, and the treated water is reused to irrigate our gardens instead of fresh water.</p></div>
       </div>
       <div class="hcard child">
         <div class="ic num">16000</div>
@@ -411,7 +411,7 @@ dialog#qr::backdrop{background:rgba(10,28,66,.6);backdrop-filter:blur(3px)}
       <div class="stat"><b>4</b><span data-i18n="statPillars">Code of Conduct pillars</span></div>
       <div class="stat"><b>4</b><span data-i18n="statLangs">Languages</span></div>
       <div class="stat"><b class="g">16000</b><span data-i18n="statHelpline">Child Helpline (24/7, free)</span></div>
-      <div class="stat"><b>24/7</b><span data-i18n="statEv">Free EV charging</span></div>
+      <div class="stat"><b>♻</b><span data-i18n="statEv">Gardens irrigated with treated water</span></div>
     </div>
   </div>
 </div>
@@ -603,7 +603,7 @@ dialog#qr::backdrop{background:rgba(10,28,66,.6);backdrop-filter:blur(3px)}
       <p class="note" id="reqNote" role="alert" data-i18n="requiredNote">Please answer all four questions before submitting.</p>
 
       <div class="actions">
-        <p class="office" data-i18n="surveyPrivacy">Quality &amp; Sustainability Office: lagunavista.ssh_quality@pickalbatros.com</p>
+        <p class="office" data-i18n="surveyPrivacy">Quality &amp; Sustainability Office: lagunavista.ssh_fo@pickalbatros.com</p>
         <button type="submit" class="submit" id="submitBtn"><span class="spin"></span><span id="submitLbl" data-i18n="submitBtn">Submit Sustainability Feedback</span></button>
       </div>
     </form>
@@ -634,7 +634,7 @@ dialog#qr::backdrop{background:rgba(10,28,66,.6);backdrop-filter:blur(3px)}
       <p class="fmeta" data-i18n="footerMeta">Sustainability Management System (SMS) • Policy PAB-LV-P-27 &amp; Survey PAB-LV-A-R08 • Aligned with GSTC Industry Criteria</p>
     </div>
     <div class="fr">
-      <p><a class="fmail" href="mailto:lagunavista.ssh_quality@pickalbatros.com">lagunavista.ssh_quality@pickalbatros.com</a> <span style="color:var(--sand)">|</span> <a class="fmail" href="https://www.pickalbatros.com" target="_blank" rel="noopener">www.pickalbatros.com</a></p>
+      <p><a class="fmail" href="mailto:lagunavista.ssh_fo@pickalbatros.com">lagunavista.ssh_fo@pickalbatros.com</a> <span style="color:var(--sand)">|</span> <a class="fmail" href="https://www.pickalbatros.com" target="_blank" rel="noopener">www.pickalbatros.com</a></p>
       <p class="fem" data-i18n="footerEmergency">Egypt 24/7 Child Helpline: 16000 • Nabq Bay, South Sinai, Egypt</p>
       <button type="button" class="qrlink no-print" id="openQr">
         <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2v2h-2zM14 18h2v2h-2zM18 18h2v2h-2z"/></svg>
@@ -1942,7 +1942,7 @@ var QRCode=req('./index');var ECL=req('./QRErrorCorrectLevel');window.QRLocal={m
 /* ==========================================================
    CONFIG
    ========================================================== */
-const EMAIL = 'lagunavista.ssh_quality@pickalbatros.com';
+const EMAIL = 'lagunavista.ssh_fo@pickalbatros.com';
 const ENDPOINT = 'https://formsubmit.co/ajax/' + EMAIL;   // delivers each response to the email above
 const LANG_NAMES = { en:'English', ar:'Arabic', ru:'Russian', it:'Italian' };
 
@@ -1961,12 +1961,12 @@ const i18n = {
     heroCtaCode:"Explore Guest Code of Conduct",
     heroCtaSurvey:"Take 1-Minute GSTC Survey",
     cardSmsTitle:"GSTC Sustainability Management (SMS)",
-    cardSmsDesc:"Active water & energy metering, zero-idle electric club car fleet, single-use plastic reduction, and Ras Mohamed / Nabq Protected Area partnership.",
-    cardEvTitle:"Complimentary 24/7 EV Charging Station",
-    cardEvDesc:"Guests driving electric vehicles enjoy free 24/7 on-site charging, complemented by shared airport transfers and zero-emission resort club cars.",
+    cardSmsDesc:"Monthly water and energy metering, a single-use plastic reduction programme and protection of the coral reef next to our beach.",
+    cardEvTitle:"Treated Water for Our Gardens",
+    cardEvDesc:"All hotel wastewater is treated in our own licensed treatment plant, and the treated water is reused to irrigate our gardens instead of fresh water.",
     cardChildTitle:"Child Safeguarding & Egypt Helpline (16000)",
     cardChildDesc:"Strict zero-tolerance policy against child labor or exploitation (PAB-LV-P-01). Report any concern immediately to Management or Egypt's 24/7 Toll-Free NCCM Helpline: 16000.",
-    statPillars:"Code of Conduct pillars", statLangs:"Languages", statHelpline:"Child Helpline (24/7, free)", statEv:"Free EV charging",
+    statPillars:"Code of Conduct pillars", statLangs:"Languages", statHelpline:"Child Helpline (24/7, free)", statEv:"Gardens irrigated with treated water",
     pillarsEyebrow:"POLICY PAB-LV-P-27 • GSTC SECTIONS B, C & D",
     pillarsTitle:"Guest Code of Conduct: Four Core Pillars",
     pillarsSubtitle:"Select a pillar below to explore practical guidelines for protecting Sharm El Sheikh's heritage, coral reefs, wildlife, and local community.",
@@ -2020,7 +2020,7 @@ const i18n = {
     q4CommentPh:"Share your ideas to help us become even greener...",
     privacyNote:"Your answers go directly to the hotel's Quality & Sustainability Office and are used only for internal review. Name and room are optional.",
     requiredNote:"Please answer all four questions before submitting.",
-    surveyPrivacy:"Quality & Sustainability Office: lagunavista.ssh_quality@pickalbatros.com",
+    surveyPrivacy:"Quality & Sustainability Office: lagunavista.ssh_fo@pickalbatros.com",
     submitBtn:"Submit Sustainability Feedback", sending:"Sending…",
     progress:n=>`${n} of 4 questions answered`,
     confirmTitle:"Thank You! Your GSTC Sustainability Response Has Been Recorded.",
@@ -2050,12 +2050,12 @@ const i18n = {
     heroCtaCode:"استكشف مدونة سلوك النزلاء",
     heroCtaSurvey:"شارك في استبيان الاستدامة (دقيقة واحدة)",
     cardSmsTitle:"نظام إدارة الاستدامة (GSTC SMS)",
-    cardSmsDesc:"رصد دقيق لاستهلاك المياه والطاقة، أسطول سيارات نادي كهربائية صفرية الانبعاثات، تقليل البلاستيك أحادي الاستخدام، وشراكة لحماية محميتي نبق ورأس محمد.",
-    cardEvTitle:"محطة شحن مجانية للسيارات الكهربائية 24/7",
-    cardEvDesc:"تتوفر محطة شحن مجانية على مدار الساعة لسيارات الضيوف الكهربائية، إلى جانب خيارات النقل المشترك من وإلى المطار وسيارات النادي الكهربائية داخل المنتجع.",
+    cardSmsDesc:"قياس شهري لاستهلاك المياه والطاقة، وبرنامج لتقليل البلاستيك أحادي الاستخدام، وحماية الشعاب المرجانية المجاورة لشاطئنا.",
+    cardEvTitle:"مياه معالجة لري حدائقنا",
+    cardEvDesc:"تُعالَج جميع مياه الصرف في محطة المعالجة المرخصة الخاصة بالفندق، ويُعاد استخدام المياه المعالجة في ري الحدائق بدلاً من المياه العذبة.",
     cardChildTitle:"حماية الطفل وخط النجدة المجاني (16000)",
     cardChildDesc:"سياسة عدم تسامح مطلق تجاه عمالة الأطفال أو استغلالهم (PAB-LV-P-01). يُرجى إبلاغ إدارة الفندق فوراً أو الاتصال بخط نجدة الطفل المجاني في مصر: 16000.",
-    statPillars:"ركائز مدونة السلوك", statLangs:"لغات", statHelpline:"خط نجدة الطفل (مجاني 24/7)", statEv:"شحن مجاني للسيارات الكهربائية",
+    statPillars:"ركائز مدونة السلوك", statLangs:"لغات", statHelpline:"خط نجدة الطفل (مجاني 24/7)", statEv:"ري الحدائق بالمياه المعالجة",
     pillarsEyebrow:"السياسة PAB-LV-P-27 • معايير GSTC الأقسام B و C و D",
     pillarsTitle:"مدونة قواعد سلوك النزلاء: الركائز الأربع الأساسية",
     pillarsSubtitle:"اختر إحدى الركائز أدناه للتعرف على الإرشادات العملية لحماية التراث السيناوي والشعاب المرجانية والحياة البرية والمجتمع المحلي.",
@@ -2109,7 +2109,7 @@ const i18n = {
     q4CommentPh:"شاركنا أفكارك لمساعدتنا في حماية البيئة بشكل أفضل...",
     privacyNote:"تُرسل إجاباتكم مباشرة إلى مكتب الجودة والاستدامة بالفندق وتُستخدم للمراجعة الداخلية فقط. الاسم ورقم الغرفة اختياريان.",
     requiredNote:"يُرجى الإجابة على الأسئلة الأربعة قبل الإرسال.",
-    surveyPrivacy:"مكتب الجودة والاستدامة: lagunavista.ssh_quality@pickalbatros.com",
+    surveyPrivacy:"مكتب الجودة والاستدامة: lagunavista.ssh_fo@pickalbatros.com",
     submitBtn:"إرسال تقييم الاستدامة", sending:"جارٍ الإرسال…",
     progress:n=>`تمت الإجابة على ${n} من 4 أسئلة`,
     confirmTitle:"شكراً لكم! تم تسجيل مشاركتكم في استبيان الاستدامة بنجاح.",
@@ -2139,12 +2139,12 @@ const i18n = {
     heroCtaCode:"Изучить Правила поведения",
     heroCtaSurvey:"Пройти опрос GSTC (1 мин.)",
     cardSmsTitle:"Управление устойчивым развитием (GSTC SMS)",
-    cardSmsDesc:"Контроль расхода воды и энергии, электромобили с нулевым уровнем выбросов, сокращение одноразового пластика и защита заповедников Набк и Рас-Мохаммед.",
-    cardEvTitle:"Бесплатная зарядка электромобилей 24/7",
-    cardEvDesc:"Гости на электромобилях могут бесплатно пользоваться круглосуточной зарядной станцией на территории курорта, а также групповым трансфером из аэропорта и электрокарами курорта.",
+    cardSmsDesc:"Ежемесячный учёт воды и энергии, программа сокращения одноразового пластика и защита кораллового рифа у нашего пляжа.",
+    cardEvTitle:"Очищенная вода для наших садов",
+    cardEvDesc:"Все сточные воды отеля очищаются на собственных лицензированных очистных сооружениях, а очищенная вода используется для полива садов вместо пресной.",
     cardChildTitle:"Защита детей и горячая линия Египта (16000)",
     cardChildDesc:"Политика нулевой терпимости к детскому труду и эксплуатации (PAB-LV-P-01). Немедленно сообщайте администрации или по круглосуточной бесплатной горячей линии NCCM: 16000.",
-    statPillars:"принципа поведения", statLangs:"языка", statHelpline:"Линия защиты детей (24/7, бесплатно)", statEv:"Бесплатная зарядка электромобилей",
+    statPillars:"принципа поведения", statLangs:"языка", statHelpline:"Линия защиты детей (24/7, бесплатно)", statEv:"Полив садов очищенной водой",
     pillarsEyebrow:"ПОЛИТИКА PAB-LV-P-27 • РАЗДЕЛЫ GSTC B, C И D",
     pillarsTitle:"Правила поведения гостей: Четыре ключевых принципа",
     pillarsSubtitle:"Выберите раздел ниже, чтобы ознакомиться с рекомендациями по защите культуры Синая, коралловых рифов, дикой природы и местного сообщества.",
@@ -2198,7 +2198,7 @@ const i18n = {
     q4CommentPh:"Поделитесь идеями, как сделать наш курорт ещё экологичнее...",
     privacyNote:"Ваши ответы направляются напрямую в Отдел качества и устойчивого развития отеля и используются только для внутреннего анализа. Имя и номер комнаты указывать необязательно.",
     requiredNote:"Пожалуйста, ответьте на все четыре вопроса перед отправкой.",
-    surveyPrivacy:"Отдел качества и устойчивого развития: lagunavista.ssh_quality@pickalbatros.com",
+    surveyPrivacy:"Отдел качества и устойчивого развития: lagunavista.ssh_fo@pickalbatros.com",
     submitBtn:"Отправить отзыв", sending:"Отправка…",
     progress:n=>`Отвечено ${n} из 4 вопросов`,
     confirmTitle:"Спасибо! Ваш отзыв по программе GSTC успешно записан.",
@@ -2228,12 +2228,12 @@ const i18n = {
     heroCtaCode:"Esplora il Codice di Condotta",
     heroCtaSurvey:"Partecipa al Sondaggio GSTC (1 min)",
     cardSmsTitle:"Gestione Sostenibile GSTC (SMS)",
-    cardSmsDesc:"Monitoraggio idrico ed energetico, flotta elettrica a zero emissioni, riduzione della plastica monouso e tutela delle Aree Protette di Nabq e Ras Mohamed.",
-    cardEvTitle:"Stazione di Ricarica EV Gratuita 24/7",
-    cardEvDesc:"Gli ospiti con veicoli elettrici usufruiscono della ricarica gratuita 24 ore su 24 in loco, affiancata da transfer aeroportuali condivisi e golf car elettriche a zero emissioni.",
+    cardSmsDesc:"Misurazione mensile di acqua ed energia, un programma di riduzione della plastica monouso e tutela della barriera corallina accanto alla nostra spiaggia.",
+    cardEvTitle:"Acqua Depurata per i Nostri Giardini",
+    cardEvDesc:"Tutte le acque reflue dell'hotel sono trattate nel nostro impianto di depurazione autorizzato e l'acqua depurata è riutilizzata per irrigare i giardini al posto dell'acqua dolce.",
     cardChildTitle:"Tutela dei Minori e Linea Verde Egitto (16000)",
     cardChildDesc:"Politica di tolleranza zero contro il lavoro minorile e lo sfruttamento (PAB-LV-P-01). Segnalare qualsiasi sospetto alla Direzione o al numero gratuito NCCM attivo 24/7: 16000.",
-    statPillars:"pilastri del Codice", statLangs:"lingue", statHelpline:"Linea tutela minori (24/7, gratuita)", statEv:"Ricarica EV gratuita",
+    statPillars:"pilastri del Codice", statLangs:"lingue", statHelpline:"Linea tutela minori (24/7, gratuita)", statEv:"Giardini irrigati con acqua depurata",
     pillarsEyebrow:"POLITICA PAB-LV-P-27 • SEZIONI GSTC B, C E D",
     pillarsTitle:"Codice di Condotta per gli Ospiti: I Quattro Pilastri",
     pillarsSubtitle:"Seleziona un pilastro qui sotto per scoprire le linee guida pratiche per proteggere il patrimonio del Sinai, la barriera corallina, la fauna e la comunità locale.",
@@ -2287,7 +2287,7 @@ const i18n = {
     q4CommentPh:"Condividi le tue idee per aiutarci a essere ancora più sostenibili...",
     privacyNote:"Le vostre risposte arrivano direttamente all'Ufficio Qualità e Sostenibilità dell'hotel e sono usate solo per il riesame interno. Nome e camera sono facoltativi.",
     requiredNote:"Rispondi a tutte e quattro le domande prima di inviare.",
-    surveyPrivacy:"Ufficio Qualità e Sostenibilità: lagunavista.ssh_quality@pickalbatros.com",
+    surveyPrivacy:"Ufficio Qualità e Sostenibilità: lagunavista.ssh_fo@pickalbatros.com",
     submitBtn:"Invia Feedback sulla Sostenibilità", sending:"Invio in corso…",
     progress:n=>`${n} domande su 4 completate`,
     confirmTitle:"Grazie! La vostra risposta al sondaggio GSTC è stata registrata.",
