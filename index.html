@@ -1943,7 +1943,7 @@ var QRCode=req('./index');var ECL=req('./QRErrorCorrectLevel');window.QRLocal={m
    CONFIG
    ========================================================== */
 const EMAIL = 'lagunavista.ssh_fo@pickalbatros.com';
-const ENDPOINT = 'https://formsubmit.co/ajax/' + EMAIL;   // delivers each response to the email above
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzjTSfBknZXFM1rmqD3WAis7vFogD7Vu5XeIyT7Twix9fldWOucUV9K0KvnTkIxrQV4vA/exec';   // hotel Google Apps Script: saves each response in the responses Sheet and emails it to EMAIL
 const LANG_NAMES = { en:'English', ar:'Arabic', ru:'Russian', it:'Italian' };
 
 /* ==========================================================
@@ -2434,7 +2434,7 @@ async function send(p){
   try{
     const res = await fetch(ENDPOINT, {
       method:'POST',
-      headers:{ 'Content-Type':'application/json', 'Accept':'application/json' },
+      headers:{ 'Content-Type':'text/plain;charset=utf-8' },
       body: JSON.stringify(p.data),
       signal: ctrl.signal
     });
