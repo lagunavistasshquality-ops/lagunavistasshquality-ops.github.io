@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laguna Vista Staff Platform | منصة العاملين – Pickalbatros Laguna Vista</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#102B61;--gold:#8B7550;--sand:#E8D7B9;--cream:#F9F7F3;--ink:#1E293B;--muted:#5B6576;--line:#E2E6EE;--ok:#0F766E;--err:#B42318;--warn:#B45309}
+*{box-sizing:border-box}
+body{margin:0;font-family:Cairo,Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+body.en{font-family:Inter,Cairo,system-ui,sans-serif}
+body.en .ar,body.ar .en{display:none!important}
+header{background:var(--navy);color:#fff;border-bottom:4px solid var(--gold)}
+.hwrap{max-width:1050px;margin:auto;padding:14px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.hwrap img{height:54px;background:#fff;border-radius:8px;padding:4px 8px}
+.htitle{flex:1;min-width:200px}
+.htitle b{display:block;font-size:20px}
+.htitle small{color:var(--sand)}
+.lang{background:var(--gold);color:#fff;border:0;border-radius:20px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer}
+nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;overflow-x:auto}
+.nwrap{max-width:1050px;margin:auto;display:flex;gap:4px;padding:6px 10px;white-space:nowrap}
+nav button{background:none;border:0;padding:9px 12px;border-radius:18px;font:inherit;font-weight:600;color:var(--muted);cursor:pointer}
+nav button.on{background:var(--navy);color:#fff}
+main{max-width:1050px;margin:auto;padding:18px 14px 50px}
+section{display:none}section.on{display:block}
+h1{font-size:24px;color:var(--navy);margin:6px 0 12px}
+h2{font-size:19px;color:var(--navy);margin:18px 0 8px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0;box-shadow:0 2px 8px -6px rgba(16,43,97,.3)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;border-top:4px solid var(--gold)}
+.tile:hover{box-shadow:0 6px 16px -8px rgba(16,43,97,.4)}
+.tile b{color:var(--navy);display:block;font-size:17px}
+.tile span{color:var(--muted);font-size:14px}
+.stat{display:flex;gap:10px;flex-wrap:wrap}
+.stat div{flex:1;min-width:150px;background:var(--navy);color:#fff;border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:22px;color:var(--sand)}
+ul{padding-inline-start:22px;margin:6px 0}li{margin:3px 0}
+.never li{color:var(--err)}
+.tag{display:inline-block;background:var(--sand);color:var(--navy);border-radius:10px;padding:1px 9px;font-size:13px;font-weight:700;margin:2px}
+.alert{border-inline-start:5px solid var(--err);background:#FEF3F2}
+.note{border-inline-start:5px solid var(--gold);background:#FFFBF2}
+select,input,textarea{width:100%;font:inherit;padding:9px 11px;border:1px solid #C9D0DC;border-radius:10px;background:#fff;margin:4px 0 10px}
+textarea{min-height:110px}
+label{font-weight:600;display:block}
+.q{border-bottom:1px dashed var(--line);padding:10px 0}
+.scale{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.scale label{font-weight:500;border:1px solid #C9D0DC;border-radius:18px;padding:5px 12px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.scale input{width:auto;margin:0}
+.scale label:has(input:checked){background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn{background:var(--navy);color:#fff;border:0;border-radius:24px;padding:11px 26px;font:inherit;font-weight:700;cursor:pointer}
+.btn:disabled{opacity:.5}
+.btn.alt{background:var(--gold)}
+.msg{display:none;padding:12px 14px;border-radius:10px;margin-top:12px;font-weight:600}
+.msg.ok{display:block;background:#ECFDF3;color:var(--ok)}
+.msg.bad{display:block;background:#FEF3F2;color:var(--err)}
+.code{font-family:monospace;font-size:22px;background:var(--navy);color:#fff;padding:6px 14px;border-radius:8px;letter-spacing:2px;display:inline-block;direction:ltr}
+.dept{border:1px solid var(--line);border-radius:12px;margin:8px 0;background:#fff}
+.dept summary{padding:12px 16px;font-weight:700;color:var(--navy);cursor:pointer}
+.dept .in{padding:0 16px 14px}
+.hp{position:absolute;left:-9999px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
+.qz{margin:10px 0}.qz .scale label{border-radius:10px}
+@media print{nav,header .lang,.btn{display:none}}
+</style>
+</head>
+<body class="ar">
+<header><div class="hwrap">
+<img src="data:image/jpeg;base64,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" alt="Pickalbatros Laguna Vista Hotel">
+<div class="htitle"><b><span class="en">Staff Sustainability Platform</span><span class="ar">منصة العاملين للاستدامة</span></b>
+<small><span class="en">Pickalbatros Laguna Vista Hotel &amp; Laguna Club – Sharm El Sheikh</span><span class="ar">فندق بيك الباتروس لاجونا فيستا ولاجونا كلوب – شرم الشيخ</span></small></div>
+<button class="lang" onclick="setLang(lang==='ar'?'en':'ar')"><span class="en">العربية</span><span class="ar">English</span></button>
+</div></header>
+<nav><div class="nwrap" id="nav"></div></nav>
+<main>
+
+<section id="home">
+<h1><span class="en">Welcome to our team platform</span><span class="ar">أهلاً بك في منصة فريق العمل</span></h1>
+<div class="card"><p class="en">Our hotel is working towards GSTC-recognised sustainability certification. This platform gives every employee, in Laguna Vista and Laguna Club, what they need in one place: how we work sustainably, your department's work instructions, your rights at work, the staff satisfaction survey, a confidential way to raise a complaint, and a place to share ideas or report a problem.</p>
+<p class="ar">يعمل فندقنا للحصول على شهادة استدامة معتمدة من المجلس العالمي للسياحة المستدامة (GSTC). هذه المنصة تجمع لكل موظف في لاجونا فيستا ولاجونا كلوب كل ما يحتاجه في مكان واحد: كيف نعمل بشكل مستدام، وتعليمات العمل الخاصة بقسمك، وحقوقك في العمل، واستبيان رضا العاملين، وطريقة سرية لتقديم شكوى، ومكان لمشاركة أفكارك أو الإبلاغ عن مشكلة.</p></div>
+<div class="grid" id="tiles"></div>
+<div class="card alert"><b><span class="en">Emergency?</span><span class="ar">حالة طوارئ؟</span></b>
+<span class="en">Raise the alarm, call hotel Security and, if needed: Ambulance 123 · Fire 180 · Police 122 · Tourist Police 126 · Child Helpline 16000.</span>
+<span class="ar">أطلق الإنذار واتصل بأمن الفندق، وعند الحاجة: الإسعاف 123 · المطافئ 180 · الشرطة 122 · شرطة السياحة 126 · خط نجدة الطفل 16000.</span></div>
+</section>
+
+<section id="sust">
+<h1><span class="en">Sustainability at our hotel</span><span class="ar">الاستدامة في فندقنا</span></h1>
+<div class="card"><p class="en">We are on the Red Sea coast of South Sinai, next to some of the most valuable coral reefs in the world, in a desert where water is scarce. Sustainability means running the hotel so this remains possible: less energy, water and waste, protecting the sea and nature, treating employees fairly, supporting the local community and respecting Egyptian and Bedouin culture.</p>
+<p class="ar">نحن على ساحل البحر الأحمر في جنوب سيناء، بجوار بعض أثمن الشعاب المرجانية في العالم، وفي صحراء المياه فيها نادرة. الاستدامة تعني أن ندير الفندق بطريقة تحافظ على ذلك: طاقة ومياه ومخلفات أقل، وحماية البحر والطبيعة، ومعاملة عادلة للعاملين، ودعم المجتمع المحلي، واحترام الثقافة المصرية والبدوية.</p></div>
+<h2><span class="en">Our numbers (Jan–Nov 2026, per guest night)</span><span class="ar">أرقامنا (يناير–نوفمبر 2026، لكل ليلة نزيل)</span></h2>
+<div class="stat">
+<div><b>≈ 66 kWh</b><span class="en">energy</span><span class="ar">طاقة</span></div>
+<div><b>≈ 480 L</b><span class="en">municipal water</span><span class="ar">مياه من الشبكة</span></div>
+<div><b>≈ 1.9 kg</b><span class="en">waste (almost half is food)</span><span class="ar">مخلفات (نصفها تقريباً طعام)</span></div>
+</div>
+<h2><span class="en">Our commitments</span><span class="ar">التزاماتنا</span></h2>
+<div class="card"><ul class="en"><li>Comply with the law and protect the health and safety of guests, employees and contractors.</li><li>Reduce energy, water and waste; protect the sea, the reef and nature.</li><li>Avoid single-use plastics where possible; buy responsibly, preferring local and certified products.</li><li>Fair employment and training, with priority to local people.</li><li>Protect children and vulnerable people; no harassment, exploitation or discrimination.</li><li>Respect and share Egyptian and Bedouin culture; give guests honest information.</li><li>Measure our results, set targets and keep improving.</li></ul>
+<ul class="ar"><li>الالتزام بالقانون وحماية صحة وسلامة النزلاء والعاملين والمقاولين.</li><li>تقليل الطاقة والمياه والمخلفات، وحماية البحر والشعاب المرجانية والطبيعة.</li><li>تجنب البلاستيك أحادي الاستخدام قدر الإمكان، والشراء المسؤول مع تفضيل المنتجات المحلية والمعتمدة.</li><li>توظيف عادل وتدريب، مع أولوية لأبناء المنطقة.</li><li>حماية الأطفال والفئات المستضعفة؛ لا تسامح مع التحرش أو الاستغلال أو التمييز.</li><li>احترام الثقافة المصرية والبدوية والتعريف بها، وإعطاء النزلاء معلومات صادقة.</li><li>قياس نتائجنا ووضع أهداف والتحسين المستمر.</li></ul></div>
+<h2><span class="en">What every employee does</span><span class="ar">ما يفعله كل موظف</span></h2>
+<div class="grid">
+<div class="card"><b>⚡ <span class="en">Energy</span><span class="ar">الطاقة</span></b><ul class="en"><li>Switch off lights, AC and equipment not needed.</li><li>Keep cold-room and AC doors closed.</li></ul><ul class="ar"><li>أطفئ الإضاءة والتكييف والأجهزة غير المستخدمة.</li><li>أغلق أبواب غرف التبريد والأماكن المكيفة.</li></ul></div>
+<div class="card"><b>💧 <span class="en">Water</span><span class="ar">المياه</span></b><ul class="en"><li>Report leaks, dripping taps and running toilets to Engineering at once.</li><li>Never leave taps or hoses running.</li></ul><ul class="ar"><li>أبلغ الصيانة فوراً عن أي تسريب أو حنفية تنقط أو سيفون يعمل باستمرار.</li><li>لا تترك الحنفيات أو الخراطيم مفتوحة.</li></ul></div>
+<div class="card"><b>♻ <span class="en">Waste</span><span class="ar">المخلفات</span></b><ul class="en"><li>Use the right bin: food, plastic, glass, metal, paper, general.</li><li>Batteries, lamps and chemical containers go to hazardous waste.</li><li>Take only the food you will eat.</li></ul><ul class="ar"><li>استخدم الصندوق الصحيح: طعام، بلاستيك، زجاج، معادن، ورق، عام.</li><li>البطاريات واللمبات وعبوات الكيماويات تذهب للمخلفات الخطرة.</li><li>خذ من الطعام ما ستأكله فقط.</li></ul></div>
+<div class="card"><b>🧪 <span class="en">Chemicals</span><span class="ar">الكيماويات</span></b><ul class="en"><li>Use only as instructed, with gloves and goggles where shown.</li><li>Never mix chemicals or use unlabelled bottles.</li></ul><ul class="ar"><li>استخدمها حسب التعليمات فقط، مع القفازات والنظارات عند الحاجة.</li><li>لا تخلط الكيماويات أبداً ولا تستخدم عبوات بدون ملصق.</li></ul></div>
+<div class="card"><b>🐠 <span class="en">Sea and nature</span><span class="ar">البحر والطبيعة</span></b><ul class="en"><li>Do not touch, stand on, feed or collect corals, shells or marine life.</li><li>Politely remind guests of the reef rules.</li></ul><ul class="ar"><li>لا تلمس الشعاب أو تقف عليها، ولا تطعم الأسماك، ولا تجمع الأصداف أو الكائنات البحرية.</li><li>ذكّر النزلاء بلطف بتعليمات حماية الشعاب.</li></ul></div>
+<div class="card"><b>🤝 <span class="en">People and culture</span><span class="ar">الناس والثقافة</span></b><ul class="en"><li>Treat everyone with respect.</li><li>Report harassment, abuse or any risk to a child immediately.</li><li>Give guests only true information about the hotel.</li></ul><ul class="ar"><li>عامل الجميع باحترام.</li><li>أبلغ فوراً عن أي تحرش أو إساءة أو خطر على طفل.</li><li>أعطِ النزلاء معلومات صحيحة فقط عن الفندق.</li></ul></div>
+</div>
+<div class="card note"><b><span class="en">Child protection</span><span class="ar">حماية الأطفال</span></b>
+<p class="en">Our hotel has zero tolerance for the abuse or sexual exploitation of children. Never be alone and out of sight with a child guest, never photograph children without their parents' permission, and report any concern at once to your manager, Security or through Speak Up. If a child is in danger, call the Tourist Police 126 or the Child Helpline 16000.</p>
+<p class="ar">فندقنا لا يتسامح إطلاقاً مع الإساءة للأطفال أو استغلالهم جنسياً. لا تبقَ أبداً وحدك بعيداً عن الأنظار مع طفل من النزلاء، ولا تصور الأطفال بدون إذن الوالدين، وأبلغ فوراً عن أي شك لمديرك أو للأمن أو من خلال "تحدث بأمان". إذا كان طفل في خطر اتصل بشرطة السياحة 126 أو خط نجدة الطفل 16000.</p></div>
+</section>
+
+<section id="wi">
+<h1><span class="en">Work instructions by department</span><span class="ar">تعليمات العمل حسب القسم</span></h1>
+<div class="card note"><span class="en">These are the minimum sustainability practices in each department. They do not replace legal, health &amp; safety or HACCP procedures. After reading yours, confirm it in "Quiz &amp; confirm".</span><span class="ar">هذه هي الحد الأدنى من ممارسات الاستدامة في كل قسم، ولا تحل محل إجراءات القانون والسلامة والصحة المهنية أو الهاسب. بعد قراءة تعليمات قسمك، أكّد ذلك في "اختبار وتأكيد".</span></div>
+<div id="wilist"></div>
+</section>
+
+<section id="rights">
+<h1><span class="en">Your rights at work</span><span class="ar">حقوقك في العمل</span></h1>
+<div class="card"><p class="en">These are the hotel's commitments to every employee, in line with Egyptian law and our sustainability policy. If any of them is not respected, tell HR or use Speak Up – confidentially and without any retaliation.</p><p class="ar">هذه التزامات الفندق تجاه كل موظف، وفقاً للقانون المصري وسياسة الاستدامة لدينا. إذا لم يُحترم أي منها، أبلغ الموارد البشرية أو استخدم "تحدث بأمان" – بسرية ودون أي ضرر عليك.</p></div>
+<div class="grid" id="rightslist"></div>
+</section>
+
+<section id="survey">
+<h1><span class="en">Staff satisfaction survey</span><span class="ar">استبيان رضا العاملين</span></h1>
+<div class="card note"><span class="en"><b>Anonymous.</b> Do not write your name. Results are reported only as totals; small departments are grouped. It takes about 3 minutes.</span><span class="ar"><b>بدون اسم.</b> لا تكتب اسمك. النتائج تُعرض كمجاميع فقط، والأقسام الصغيرة تُدمج معاً. يستغرق حوالي 3 دقائق.</span></div>
+<form id="fSurvey" class="card" onsubmit="return sendSurvey(event)">
+<input class="hp" name="_honey" tabindex="-1" autocomplete="off">
+<label><span class="en">Department</span><span class="ar">القسم</span> *</label><select name="dept" required class="deptsel"></select>
+<label><span class="en">Gender (optional)</span><span class="ar">النوع (اختياري)</span></label>
+<select name="gender"><option value="Prefer not to say">— / Prefer not to say</option><option value="Female">أنثى / Female</option><option value="Male">ذكر / Male</option></select>
+<div id="sq"></div>
+<label style="margin-top:12px"><span class="en">What would you improve?</span><span class="ar">ما الذي تقترح تحسينه؟</span></label><textarea name="improve" maxlength="1500"></textarea>
+<button class="btn" type="submit"><span class="en">Send survey</span><span class="ar">إرسال الاستبيان</span></button>
+<div class="msg" id="mSurvey"></div>
+</form>
+</section>
+
+<section id="speak">
+<h1><span class="en">Speak Up – confidential complaint</span><span class="ar">تحدث بأمان – شكوى سرية</span></h1>
+<div class="card alert"><span class="en">If someone is in immediate danger, call Security or 122 / 123 now. This form is not for emergencies.</span><span class="ar">إذا كان شخص في خطر حالي اتصل بالأمن أو 122 / 123 فوراً. هذا النموذج ليس للطوارئ.</span></div>
+<div class="card"><b><span class="en">How it works</span><span class="ar">كيف تعمل</span></b>
+<ul class="en"><li>You may stay <b>anonymous</b>. Your complaint goes only to the confidential handlers (HR and the Sustainability Manager) – not to your supervisor.</li><li>You receive a <b>case code</b>. Keep it: with it you can check the status and answer below, even if anonymous.</li><li>We aim to give a first answer within <b>7 working days</b> and to close the case within <b>30 days</b>.</li><li><b>No retaliation:</b> no one is punished for reporting in good faith. Retaliation itself is a disciplinary offence.</li><li>You can also speak to HR, your Head of Department or the General Manager directly.</li></ul>
+<ul class="ar"><li>يمكنك أن تبقى <b>مجهول الهوية</b>. شكواك تصل فقط للمسؤولين عن الشكاوى السرية (الموارد البشرية ومدير الاستدامة) – وليس لرئيسك المباشر.</li><li>ستحصل على <b>رقم حالة</b>. احتفظ به: تستطيع به متابعة حالة الشكوى والرد عليها بالأسفل حتى لو كنت مجهول الهوية.</li><li>نسعى لإعطاء أول رد خلال <b>7 أيام عمل</b> وإغلاق الحالة خلال <b>30 يوماً</b>.</li><li><b>لا انتقام:</b> لا يُعاقب أحد على إبلاغ بحسن نية، والانتقام نفسه مخالفة تأديبية.</li><li>تستطيع أيضاً التحدث مباشرة مع الموارد البشرية أو مدير قسمك أو المدير العام.</li></ul></div>
+<form id="fGrv" class="card" onsubmit="return sendGrv(event)">
+<input class="hp" name="_honey" tabindex="-1" autocomplete="off">
+<label><span class="en">Type of concern</span><span class="ar">نوع الشكوى</span> *</label><select name="category" required id="grvcat"></select>
+<label><span class="en">Department (optional)</span><span class="ar">القسم (اختياري)</span></label><select name="dept" class="deptsel"></select>
+<label><span class="en">Where did it happen? (optional)</span><span class="ar">أين حدث ذلك؟ (اختياري)</span></label><input name="where" maxlength="200">
+<label><span class="en">When? (optional)</span><span class="ar">متى؟ (اختياري)</span></label><input name="when" maxlength="100">
+<label><span class="en">Describe what happened</span><span class="ar">اشرح ما حدث</span> *</label><textarea name="description" required maxlength="4000"></textarea>
+<label><span class="en">What outcome would you like? (optional)</span><span class="ar">ما الحل الذي تطلبه؟ (اختياري)</span></label><input name="outcome" maxlength="500">
+<label><span class="en">Do you want to stay anonymous?</span><span class="ar">هل تريد أن تبقى مجهول الهوية؟</span></label>
+<select name="anonymous" id="anon" onchange="document.getElementById('who').style.display=this.value==='Yes'?'none':'block'"><option value="Yes">نعم / Yes</option><option value="No">لا / No</option></select>
+<div id="who" style="display:none"><label><span class="en">Your name and phone / extension</span><span class="ar">اسمك ورقم هاتفك / تحويلتك</span></label><input name="contact" maxlength="200"></div>
+<button class="btn" type="submit"><span class="en">Send confidentially</span><span class="ar">إرسال بسرية</span></button>
+<div class="msg" id="mGrv"></div>
+</form>
+<div class="card"><b><span class="en">Check your case</span><span class="ar">متابعة شكواك</span></b>
+<input id="ccode" placeholder="LV-XXXXXXXX" style="direction:ltr;max-width:280px">
+<button class="btn alt" onclick="checkCase()"><span class="en">Check status</span><span class="ar">عرض الحالة</span></button>
+<div class="msg" id="mCase"></div></div>
+</section>
+
+<section id="ideas">
+<h1><span class="en">Ideas &amp; problem reports</span><span class="ar">أفكار وبلاغات</span></h1>
+<div class="card"><span class="en">Saw a leak, energy waste, a waste-sorting problem, a safety hazard or harm to the reef? Have an idea to save water, energy or plastic? Send it here – it goes to the Sustainability Manager and good ideas are discussed by the Sustainability Committee.</span><span class="ar">لاحظت تسريباً أو إهداراً للطاقة أو مشكلة في فرز المخلفات أو خطراً على السلامة أو ضرراً للشعاب؟ عندك فكرة لتوفير المياه أو الطاقة أو البلاستيك؟ أرسلها هنا – تصل لمدير الاستدامة وتُناقش الأفكار الجيدة في لجنة الاستدامة.</span></div>
+<form id="fIdea" class="card" onsubmit="return sendIdea(event)">
+<input class="hp" name="_honey" tabindex="-1" autocomplete="off">
+<label><span class="en">Type</span><span class="ar">النوع</span> *</label><select name="type" required id="ideatype"></select>
+<label><span class="en">Department</span><span class="ar">القسم</span></label><select name="dept" class="deptsel"></select>
+<label><span class="en">Exact location</span><span class="ar">المكان بالتحديد</span></label><input name="location" maxlength="200">
+<label><span class="en">Description</span><span class="ar">الوصف</span> *</label><textarea name="description" required maxlength="3000"></textarea>
+<label><span class="en">Your name (optional – so we can thank you)</span><span class="ar">اسمك (اختياري – لنشكرك)</span></label><input name="name" maxlength="120">
+<button class="btn" type="submit"><span class="en">Send</span><span class="ar">إرسال</span></button>
+<div class="msg" id="mIdea"></div>
+</form>
+</section>
+
+<section id="quiz">
+<h1><span class="en">Quiz &amp; confirmation</span><span class="ar">اختبار وتأكيد</span></h1>
+<div class="card note"><span class="en">After reading "Sustainability" and your department's work instructions, answer these questions and confirm. Your answer is saved in your training record.</span><span class="ar">بعد قراءة "الاستدامة" وتعليمات عمل قسمك، أجب عن هذه الأسئلة وأكّد. تُحفظ إجابتك في سجل تدريبك.</span></div>
+<form id="fQuiz" class="card" onsubmit="return sendQuiz(event)">
+<input class="hp" name="_honey" tabindex="-1" autocomplete="off">
+<label><span class="en">Full name</span><span class="ar">الاسم بالكامل</span> *</label><input name="name" required maxlength="120">
+<label><span class="en">Employee ID</span><span class="ar">الرقم الوظيفي</span> *</label><input name="empid" required maxlength="30" style="direction:ltr">
+<label><span class="en">Department</span><span class="ar">القسم</span> *</label><select name="dept" required class="deptsel"></select>
+<div id="qq"></div>
+<label style="display:flex;gap:8px;align-items:flex-start;font-weight:500"><input type="checkbox" name="confirm" required style="width:auto;margin-top:6px">
+<span><span class="en">I confirm that I have read and understood the hotel's sustainability commitments and the work instructions for my department, and I will apply them.</span><span class="ar">أؤكد أنني قرأت وفهمت التزامات الفندق في الاستدامة وتعليمات العمل الخاصة بقسمي، وسألتزم بتطبيقها.</span></span></label>
+<button class="btn" type="submit"><span class="en">Submit</span><span class="ar">إرسال</span></button>
+<div class="msg" id="mQuiz"></div>
+</form>
+</section>
+
+<section id="emerg">
+<h1><span class="en">Emergency &amp; safety</span><span class="ar">الطوارئ والسلامة</span></h1>
+<div class="stat">
+<div><b>123</b><span class="en">Ambulance</span><span class="ar">الإسعاف</span></div><div><b>180</b><span class="en">Fire</span><span class="ar">المطافئ</span></div><div><b>122</b><span class="en">Police</span><span class="ar">الشرطة</span></div><div><b>126</b><span class="en">Tourist Police</span><span class="ar">شرطة السياحة</span></div><div><b>16000</b><span class="en">Child Helpline</span><span class="ar">نجدة الطفل</span></div>
+</div>
+<div class="card"><ul class="en"><li>Know the alarm, your two nearest exits and your assembly point.</li><li>Raise the alarm and call hotel Security first; act only if it is safe.</li><li>Follow your role in the Emergency Plan; help guests with disabilities and children.</li><li>Never block exits or fire equipment. Report every accident and near miss.</li><li>Use the protective equipment provided; you may stop any work that is unsafe and report it.</li></ul>
+<ul class="ar"><li>اعرف صوت الإنذار، وأقرب مخرجين لك، ونقطة التجمع.</li><li>أطلق الإنذار واتصل بأمن الفندق أولاً، وتصرف فقط إذا كان ذلك آمناً.</li><li>نفّذ دورك في خطة الطوارئ، وساعد النزلاء من ذوي الإعاقة والأطفال.</li><li>لا تسد المخارج أو معدات الحريق أبداً، وأبلغ عن كل حادث أو حادث وشيك.</li><li>استخدم معدات الوقاية المتوفرة؛ ومن حقك إيقاف أي عمل غير آمن والإبلاغ عنه.</li></ul></div>
+</section>
+</main>
+<footer><span class="en">Pickalbatros Laguna Vista Hotel – Staff Platform · Sustainability Office</span><span class="ar">فندق بيك الباتروس لاجونا فيستا – منصة العاملين · مكتب الاستدامة</span></footer>
+
+<script>
+const ENDPOINT='https://script.google.com/macros/s/AKfycbzjTSfBknZXFM1rmqD3WAis7vFogD7Vu5XeIyT7Twix9fldWOucUV9K0KvnTkIxrQV4vA/exec';
+const ROUND='2026-12';
+let lang='ar';
+const T=(en,ar)=>({en,ar});
+const SECTIONS=[['home',T('Home','الرئيسية'),''],['sust',T('Sustainability','الاستدامة'),T('Our commitments and what every employee does','التزاماتنا وما يفعله كل موظف')],['wi',T('Work instructions','تعليمات العمل'),T('Your department, step by step','تعليمات قسمك خطوة بخطوة')],['rights',T('My rights','حقوقي'),T('Fair work, safety, equal opportunity','عمل عادل، سلامة، تكافؤ فرص')],['survey',T('Staff survey','استبيان العاملين'),T('Anonymous – 3 minutes','بدون اسم – 3 دقائق')],['speak',T('Speak Up','تحدث بأمان'),T('Confidential complaint','شكوى سرية')],['ideas',T('Ideas & reports','أفكار وبلاغات'),T('Leaks, hazards, ideas','تسريبات، مخاطر، أفكار')],['quiz',T('Quiz & confirm','اختبار وتأكيد'),T('Record your training','سجّل تدريبك')],['emerg',T('Emergency','الطوارئ'),T('Numbers and what to do','الأرقام وماذا تفعل')]];
+const DEPTS=[T('Front Office & Guest Relations','الاستقبال وعلاقات النزلاء'),T('Housekeeping & Public Areas','الإشراف الداخلي والأماكن العامة'),T('Laundry','المغسلة'),T('F&B Service & Bars','خدمة المطاعم والبارات'),T('Kitchen','المطبخ'),T('Stewarding','الستيوارد'),T('Engineering','الصيانة والهندسة'),T('Landscaping','الحدائق'),T('Pools, Beach & Jetty','حمامات السباحة والشاطئ والمرسى'),T('Kids Club & Animation','نادي الأطفال والتنشيط'),T('Security','الأمن'),T('HR & Training','الموارد البشرية والتدريب'),T('Purchasing & Stores','المشتريات والمخازن'),T('Finance, IT & Admin','المالية وتكنولوجيا المعلومات والإدارة'),T('Sales & Marketing','المبيعات والتسويق'),T('Spa','السبا'),T('Laguna Club (all departments)','لاجونا كلوب (كل الأقسام)'),T('Other','أخرى')];
+const WI=[
+['Engineering','الصيانة والهندسة',
+['Read electricity, gas and water meters at the same time every month and send them to the Sustainability Manager by the 5th.','Record every refrigerant top-up per unit (place, gas, kg); check units with repeated top-ups for leaks.','Keep chiller, AC and pool-heating set-points and schedules as agreed; adjust heating to the season.','Record generator running hours and diesel used every month.','Run the wastewater plant according to its licence: daily log, sampling, alarms; irrigate only with treated water of approved quality.','Use work permits for hot work, work at height, electrical isolation and confined spaces.'],
+['قراءة عدادات الكهرباء والغاز والمياه في نفس الموعد كل شهر وإرسالها لمدير الاستدامة قبل يوم 5.','تسجيل كل تعبئة لغاز التبريد لكل جهاز (المكان، نوع الغاز، الكمية بالكجم)، وفحص الأجهزة التي تتكرر تعبئتها بحثاً عن تسريب.','الالتزام بدرجات ضبط ومواعيد التشيلرات والتكييف وتسخين حمامات السباحة المتفق عليها، وتعديل التسخين حسب الموسم.','تسجيل ساعات تشغيل المولدات والسولار المستهلك شهرياً.','تشغيل محطة معالجة الصرف وفقاً للترخيص: سجل يومي، أخذ عينات، اختبار الإنذارات؛ والري فقط بمياه معالجة مطابقة.','استخدام تصاريح العمل للأعمال الساخنة والعمل على ارتفاع وفصل الكهرباء والأماكن المغلقة.'],
+['Release refrigerant to the air or top up a leaking unit without recording and reporting it.','Discharge untreated wastewater, or connect treated water to drinking points.'],
+['إطلاق غاز التبريد في الهواء أو تعبئة جهاز به تسريب بدون تسجيل وإبلاغ.','صرف مياه غير معالجة، أو توصيل المياه المعالجة بنقاط مياه الشرب.'],
+'Meter logs, refrigerant sheets, generator log, WWTP log and lab results','سجلات العدادات، سجلات غاز التبريد، سجل المولدات، سجل المحطة ونتائج التحاليل'],
+['Housekeeping, Laundry & Public Areas','الإشراف الداخلي والمغسلة والأماكن العامة',
+['Follow the linen and towel reuse programme: towels left on the rail are reused; change linen on the agreed schedule or on request.','Check the reuse card and guest information are in every room (Laguna Vista and Laguna Club).','Use the dosing systems and label dilution; wear gloves and goggles where shown.','Clean with minimum water: microfibre and buckets, not running taps or hoses.','Report leaks, running toilets, and lights or AC left on in empty rooms.','Separate room waste; batteries and lamps go into the hazardous-waste box.'],
+['اتباع برنامج إعادة استخدام المفارش والفوط: الفوط المعلقة على الشماعة يعاد استخدامها؛ وتغيير المفارش حسب الجدول أو عند طلب النزيل.','التأكد من وجود كارت إعادة الاستخدام ومعلومات النزلاء في كل غرفة (لاجونا فيستا ولاجونا كلوب).','استخدام أجهزة التخفيف (الدوزينج) ونسب التخفيف المكتوبة على العبوة، وارتداء القفازات والنظارات عند الحاجة.','التنظيف بأقل كمية مياه: الميكروفايبر والجرادل، وليس الحنفيات أو الخراطيم المفتوحة.','الإبلاغ عن التسريبات والسيفونات المفتوحة والإضاءة أو التكييف الشغال في الغرف الفارغة.','فرز مخلفات الغرف؛ البطاريات واللمبات في صندوق المخلفات الخطرة.'],
+['Mix chemicals or put them in unlabelled bottles.','Leave AC running with balcony doors open in empty rooms.'],
+['خلط الكيماويات أو وضعها في عبوات بدون ملصق.','ترك التكييف يعمل وباب البلكونة مفتوح في غرفة فارغة.'],
+'Room check sheets, laundry volumes, chemical issue records','كشوف فحص الغرف، كميات المغسلة، سجلات صرف الكيماويات'],
+['Kitchen & Stewarding','المطبخ والستيوارد',
+['Plan production by the occupancy forecast; refill buffets in small batches, especially near the end of service.','Weigh food waste every day by outlet and type (preparation, buffet leftover, plate waste) and record it.','Separate waste at source: food, cardboard, plastic, glass, metal, general – keep separate until collection.','Collect used cooking oil in closed containers for the licensed collector and record the quantity.','Clean grease traps on schedule; use only approved chemicals with dosing systems.','Follow HACCP; surplus safe food only according to approved food-safety rules.'],
+['تخطيط الإنتاج حسب توقعات الإشغال، وإعادة ملء البوفيه بكميات صغيرة خاصة قرب نهاية الخدمة.','وزن مخلفات الطعام يومياً حسب المطعم والنوع (تحضير، بواقي البوفيه، بواقي الأطباق) وتسجيلها.','فرز المخلفات من المصدر: طعام، كرتون، بلاستيك، زجاج، معادن، عام – وإبقاؤها منفصلة حتى الجمع.','تجميع زيت الطهي المستعمل في عبوات مغلقة للمتعهد المرخص وتسجيل الكمية.','تنظيف مصائد الدهون حسب الجدول، واستخدام الكيماويات المعتمدة فقط مع أجهزة التخفيف.','الالتزام بالهاسب؛ والتعامل مع فائض الطعام الآمن فقط وفق قواعد سلامة الغذاء المعتمدة.'],
+['Pour oil, grease or chemicals into drains.','Put recyclables or hazardous items in the food-waste bin.'],
+['صب الزيت أو الدهون أو الكيماويات في الصرف.','وضع مواد قابلة للتدوير أو مواد خطرة في صندوق مخلفات الطعام.'],
+'Food-waste log, waste weights, used-oil notes, grease-trap records, HACCP records','سجل مخلفات الطعام، أوزان المخلفات، إيصالات الزيت المستعمل، سجلات مصائد الدهون، سجلات الهاسب'],
+['F&B Service & Bars','خدمة المطاعم والبارات',
+['Serve water from dispensers or refill points where provided.','No plastic straws, stirrers or single-use plastic cups at bars and beach bars.','Make sure vegetarian and vegan options are available and labelled.','Separate glass, cans, plastic and food waste behind the bar and in the restaurant.','Politely encourage guests to take what they will eat.'],
+['تقديم المياه من الموزعات أو نقاط إعادة الملء حيثما توفرت.','لا شفاطات ولا مقلبات ولا أكواب بلاستيك أحادية الاستخدام في البارات وبارات الشاطئ.','التأكد من توفر خيارات نباتية وفيجان مع توضيحها.','فرز الزجاج والعلب والبلاستيك ومخلفات الطعام خلف البار وفي المطعم.','تشجيع النزلاء بلطف على أخذ ما سيأكلونه فقط.'],
+['Hand out single-use plastic items that the hotel has eliminated.'],['تقديم أدوات بلاستيك أحادية الاستخدام ألغاها الفندق.'],
+'Outlet checklists, menus','قوائم فحص المنافذ، قوائم الطعام'],
+['Front Office & Guest Relations','الاستقبال وعلاقات النزلاء',
+['Explain the linen reuse programme, water and energy saving and the reef code at check-in.','Record every sustainability comment or complaint and the answer given; pass it to the department.','With consent, flag guests who need help in an emergency (disability, reduced mobility).','Give only accurate information about facilities, accessibility and sustainability.','Send monthly guest nights and occupied rooms from the PMS to the Sustainability Manager.','Show guests the QR code of the guest Code of Conduct and survey.'],
+['شرح برنامج إعادة استخدام المفارش وتوفير المياه والطاقة وتعليمات حماية الشعاب عند الوصول.','تسجيل كل ملاحظة أو شكوى عن الاستدامة والرد عليها، وتحويلها للقسم المختص.','بموافقة النزيل، تمييز النزلاء الذين يحتاجون مساعدة في الطوارئ (إعاقة، صعوبة حركة).','إعطاء معلومات صحيحة فقط عن المرافق وإمكانية الوصول والاستدامة.','إرسال ليالي النزلاء والغرف المشغولة شهرياً من نظام الحجز لمدير الاستدامة.','توجيه النزلاء لكود QR الخاص بمدونة سلوك النزلاء والاستبيان.'],
+['Promise guests services or sustainability features that the hotel does not provide.'],['وعد النزلاء بخدمات أو مزايا استدامة لا يقدمها الفندق.'],
+'Guest feedback log, monthly PMS report','سجل ملاحظات النزلاء، تقرير نظام الحجز الشهري'],
+['Purchasing & Stores','المشتريات والمخازن',
+['Record the origin (local / non-local) of fresh food on purchase records.','Prefer certified and eco-labelled products and products with less packaging.','Buy seafood only from the approved species list; never threatened species.','Do not buy single-use plastic items the hotel has eliminated; ask for returnable crates.','Keep copies of licences of contractors for waste, used oil, sludge, pest control and chemicals.','Store chemicals labelled and away from food, with safety data sheets available.'],
+['تسجيل مصدر الأغذية الطازجة (محلي / غير محلي) في سجلات الشراء.','تفضيل المنتجات المعتمدة والحاملة لعلامات بيئية والأقل تغليفاً.','شراء المأكولات البحرية فقط من قائمة الأنواع المعتمدة؛ وعدم شراء الأنواع المهددة أبداً.','عدم شراء أدوات البلاستيك أحادية الاستخدام التي ألغاها الفندق، وطلب صناديق قابلة للإرجاع.','الاحتفاظ بنسخ تراخيص متعهدي المخلفات والزيت المستعمل والحمأة ومكافحة الحشرات والكيماويات.','تخزين الكيماويات بملصقات وبعيداً عن الطعام مع توفر صحائف بيانات السلامة.'],
+['Accept products on the "not to buy" list.'],['استلام منتجات من قائمة "ممنوع الشراء".'],
+'Purchase records with origin, supplier evaluations, contractor licences, SDS file','سجلات الشراء بالمصدر، تقييم الموردين، تراخيص المتعهدين، ملف صحائف البيانات'],
+['Landscaping','الحدائق',
+['Irrigate early morning or evening; use treated water only on approved areas.','Fix broken sprinklers and drippers the same day.','Plant native and drought-tolerant species; report invasive plants.','Use only approved pesticides, applied by trained persons with PPE; record every application.','Keep green waste separate for the contractor.'],
+['الري في الصباح الباكر أو المساء، واستخدام المياه المعالجة فقط في المناطق المعتمدة.','إصلاح الرشاشات والنقاطات المكسورة في نفس اليوم.','زراعة النباتات المحلية والمتحملة للجفاف، والإبلاغ عن النباتات الغازية.','استخدام المبيدات المعتمدة فقط بواسطة أشخاص مدربين مع معدات الوقاية، وتسجيل كل استخدام.','إبقاء المخلفات الخضراء منفصلة للمتعهد.'],
+['Apply pesticides near the shore, pools or guests.'],['رش المبيدات بالقرب من الشاطئ أو حمامات السباحة أو النزلاء.'],
+'Pesticide application records, irrigation checks','سجلات استخدام المبيدات، فحوصات الري'],
+['Pools, Beach & Jetty','حمامات السباحة والشاطئ والمرسى',
+['Test pool water and record results at the required frequency; keep chlorine and acid apart.','Keep lifeguard cover, rescue equipment and signs whenever pools, slides or beach are open.','Explain the reef code: enter only at marked points, do not stand on or touch corals, do not feed fish.','Keep boats separated from swimmers at the jetty; report fuel leaks or reef damage.','Clean the beach daily with lidded bins; record the beach clean.','Report injured marine animals and reef incidents to the Recreation Manager.'],
+['اختبار مياه حمامات السباحة وتسجيل النتائج بالمعدل المطلوب، وإبعاد الكلور عن الأحماض.','وجود المنقذين ومعدات الإنقاذ واللافتات طوال فتح حمامات السباحة والزحاليق والشاطئ.','شرح تعليمات الشعاب: النزول من الأماكن المحددة فقط، عدم الوقوف على الشعاب أو لمسها، عدم إطعام الأسماك.','فصل القوارب عن السباحين عند المرسى، والإبلاغ عن أي تسريب وقود أو ضرر للشعاب.','تنظيف الشاطئ يومياً مع صناديق مغطاة وتسجيل التنظيف.','الإبلاغ عن الكائنات البحرية المصابة وحوادث الشعاب لمدير الأنشطة.'],
+['Allow guests to collect shells, corals or marine life.','Leave the chemical room open.'],['السماح للنزلاء بجمع الأصداف أو الشعاب أو الكائنات البحرية.','ترك غرفة الكيماويات مفتوحة.'],
+'Pool test logs, incident log, beach-clean record','سجلات اختبار المياه، سجل الحوادث، سجل تنظيف الشاطئ'],
+['Kids Club & Animation','نادي الأطفال والتنشيط',
+['Sign every child in and out; hand children only to registered parents or authorised persons.','Never be alone and out of sight with a child; report any concern immediately.','Include environmental activities for children (reef, recycling, water).','Present Egyptian and Bedouin culture respectfully and accurately.','Keep music and shows within agreed hours and volume.'],
+['تسجيل دخول وخروج كل طفل، وتسليم الأطفال فقط للوالدين المسجلين أو الأشخاص المفوضين.','لا تبقَ أبداً وحدك بعيداً عن الأنظار مع طفل، وأبلغ فوراً عن أي شك.','إدراج أنشطة بيئية للأطفال (الشعاب، إعادة التدوير، المياه).','تقديم الثقافة المصرية والبدوية باحترام ودقة.','الالتزام بمواعيد ومستوى صوت الموسيقى والعروض المتفق عليها.'],
+['Photograph children or share images without parents\' permission.'],['تصوير الأطفال أو نشر صورهم بدون إذن الوالدين.'],
+'Kids-club sign-in/out sheets, activity programme','كشوف دخول وخروج نادي الأطفال، برنامج الأنشطة'],
+['Security','الأمن',
+['Know and practise the Emergency Plan; check fire equipment, exits and assembly points on patrol.','Report and record incidents, accidents and near misses.','Recognise signs of exploitation or child abuse and report them to the safeguarding contact and the authorities.','Check that contractors on site have been inducted and work with permits.'],
+['معرفة خطة الطوارئ والتدريب عليها، وفحص معدات الحريق والمخارج ونقاط التجمع أثناء المرور.','الإبلاغ عن الحوادث والإصابات والحوادث الوشيكة وتسجيلها.','التعرف على علامات الاستغلال أو الإساءة للأطفال والإبلاغ عنها لمسؤول الحماية والجهات المختصة.','التأكد من أن المقاولين في الموقع حصلوا على التعريف بالتعليمات ويعملون بتصاريح.'],
+['Block emergency exits or fire equipment.'],['سد مخارج الطوارئ أو معدات الحريق.'],
+'Incident log, patrol and fire-equipment checks, drill records','سجل الحوادث، فحوصات المرور ومعدات الحريق، سجلات التدريبات'],
+['HR & Training','الموارد البشرية والتدريب',
+['Pay at least the legal minimum wage on time, with a clear payslip; obtain the same confirmation from contractors and agencies.','Verify age from official documents at recruitment; do not keep employees\' identity documents.','Announce vacancies internally and give priority to qualified local candidates; record local employment.','Give every new employee induction, including sustainability, within the first month; record all training.','Handle complaints confidentially and give the Sustainability Manager only anonymous summaries.'],
+['دفع الحد الأدنى القانوني للأجر على الأقل في موعده مع كشف مرتب واضح، والحصول على نفس التأكيد من المقاولين وشركات التوظيف.','التحقق من السن من المستندات الرسمية عند التعيين، وعدم الاحتفاظ بمستندات هوية العاملين.','الإعلان عن الوظائف داخلياً وإعطاء الأولوية للمرشحين المحليين المؤهلين، وتسجيل التوظيف المحلي.','تعريف كل موظف جديد بالعمل بما في ذلك الاستدامة خلال الشهر الأول، وتسجيل كل التدريبات.','التعامل مع الشكاوى بسرية وإعطاء مدير الاستدامة ملخصات بدون أسماء فقط.'],
+['Share personal, payroll or complaint data without need.'],['مشاركة البيانات الشخصية أو بيانات المرتبات أو الشكاوى بدون ضرورة.'],
+'Training records, wage review, local employment, confidential complaint log','سجلات التدريب، مراجعة الأجور، التوظيف المحلي، سجل الشكاوى السري'],
+['Spa, Offices, Sales & Marketing and others','السبا والمكاتب والمبيعات والتسويق وغيرها',
+['Sales & Marketing: check every sustainability or facility statement with the Sustainability Manager before publishing.','Offices: print only when needed, double-sided; switch off equipment at the end of the day.','Spa: use products as instructed, control water and energy in wet areas, separate waste.','Everyone: follow the "Sustainability" section of this platform.'],
+['المبيعات والتسويق: مراجعة أي معلومة عن الاستدامة أو المرافق مع مدير الاستدامة قبل النشر.','المكاتب: الطباعة عند الضرورة فقط وعلى الوجهين، وإطفاء الأجهزة في نهاية اليوم.','السبا: استخدام المنتجات حسب التعليمات، وترشيد المياه والطاقة في الأماكن الرطبة، وفرز المخلفات.','الجميع: الالتزام بقسم "الاستدامة" في هذه المنصة.'],
+['Publish claims that are not supported by records.'],['نشر ادعاءات غير مدعومة بسجلات.'],
+'Claim-check records','سجلات مراجعة الادعاءات']
+];
+const RIGHTS=[
+['📄','Written contract','عقد مكتوب','You receive a written employment contract and know your job, pay and working hours.','تحصل على عقد عمل مكتوب وتعرف وظيفتك وأجرك وساعات عملك.'],
+['💵','Fair pay on time','أجر عادل في موعده','At least the legal minimum wage, paid on time, with a payslip that shows overtime and deductions.','الحد الأدنى القانوني للأجر على الأقل، يُدفع في موعده، مع كشف مرتب يوضح الإضافي والخصومات.'],
+['⏰','Hours, rest and leave','ساعات العمل والراحة والإجازات','Working hours, paid overtime, weekly rest and annual leave according to Egyptian Labour Law and your contract.','ساعات العمل والإضافي المدفوع والراحة الأسبوعية والإجازة السنوية وفقاً لقانون العمل المصري وعقدك.'],
+['🦺','Safe workplace','مكان عمل آمن','Free protective equipment and safety training. You may stop unsafe work and report it without penalty.','معدات وقاية وتدريب على السلامة مجاناً. ومن حقك إيقاف أي عمل غير آمن والإبلاغ عنه بدون عقاب.'],
+['⚖','Equal opportunity','تكافؤ الفرص','No discrimination by gender, religion, origin, disability, age or other personal characteristics in hiring, pay, training or promotion. Vacancies are announced internally; qualified local candidates have priority.','لا تمييز بسبب النوع أو الديانة أو الأصل أو الإعاقة أو السن أو أي صفة شخصية في التعيين أو الأجر أو التدريب أو الترقية. تُعلن الوظائف داخلياً وللمرشحين المحليين المؤهلين الأولوية.'],
+['🆓','No forced labour','لا عمل جبري','The hotel does not keep your ID or passport, and you are free to resign with the notice required by law.','لا يحتفظ الفندق ببطاقتك أو جواز سفرك، ومن حقك الاستقالة مع الإخطار الذي يحدده القانون.'],
+['🧒','No child labour','لا عمل للأطفال','Age is checked at recruitment. No one under the legal minimum working age is employed, and young workers under 18 never do hazardous or night work.','يتم التحقق من السن عند التعيين. لا يعمل أحد أقل من الحد الأدنى القانوني لسن العمل، ولا يعمل من هم أقل من 18 سنة في أعمال خطرة أو ليلية.'],
+['🛡','No harassment or abuse','لا تحرش ولا إساءة','Zero tolerance for sexual harassment, bullying, abuse and exploitation of employees, guests or children.','لا تسامح إطلاقاً مع التحرش الجنسي أو التنمر أو الإساءة أو الاستغلال للعاملين أو النزلاء أو الأطفال.'],
+['🗣','Complaints without fear','الشكوى بدون خوف','You can complain confidentially, even anonymously, through Speak Up, HR or management. Retaliation is forbidden.','تستطيع تقديم شكوى بسرية، وحتى بدون اسم، من خلال "تحدث بأمان" أو الموارد البشرية أو الإدارة. والانتقام ممنوع.'],
+['🤝','Freedom of association','حرية التنظيم','You may join or form workers\' representation according to Egyptian law, without discrimination.','من حقك الانضمام إلى تمثيل نقابي أو عمالي أو تكوينه وفقاً للقانون المصري، بدون تمييز.'],
+['🏠','Accommodation, transport, meals','السكن والمواصلات والوجبات','Staff accommodation and hotel buses must be safe and clean, and staff meals adequate. Report any problem.','يجب أن يكون سكن العاملين وأتوبيسات الفندق آمنة ونظيفة، ووجبات العاملين مناسبة. أبلغ عن أي مشكلة.'],
+['🎓','Training and growth','التدريب والتطوير','Induction, job, safety and sustainability training for everyone, and fair chances for development.','تعريف بالعمل وتدريب على الوظيفة والسلامة والاستدامة للجميع، وفرص عادلة للتطور.'],
+['🔒','Your data is protected','بياناتك محمية','Personal, payroll and complaint information is kept confidential and used only when needed.','بياناتك الشخصية والمرتبات والشكاوى سرية ولا تُستخدم إلا عند الضرورة.']
+];
+const SQ=[T('I understand my job and what is expected of me.','أفهم مهام وظيفتي وما هو مطلوب مني.'),T('I received the training I need to do my job well and safely.','حصلت على التدريب اللازم لأداء عملي بشكل جيد وآمن.'),T('My workplace is safe and I have the protective equipment I need.','مكان عملي آمن ولدي معدات الوقاية اللازمة.'),T('My supervisor treats me fairly and with respect.','يعاملني رئيسي المباشر بعدل واحترام.'),T('My pay, working hours and days off are clear and respected.','أجري وساعات عملي وإجازاتي واضحة ومحترمة.'),T('Staff accommodation is clean and safe.','سكن العاملين نظيف وآمن.'),T('Staff transport is safe and on time.','مواصلات العاملين آمنة ومنتظمة.'),T('Staff meals are good.','وجبات العاملين جيدة.'),T('Everyone has equal chances for promotion, whatever their gender, religion, origin or disability.','الجميع لديهم فرص متساوية في الترقية بغض النظر عن النوع أو الديانة أو الأصل أو الإعاقة.'),T('I know how to make a complaint and I trust it will be handled confidentially and without retaliation.','أعرف كيف أقدم شكوى وأثق أنها ستعامل بسرية ودون أي ضرر لي.'),T('I know the hotel\'s sustainability commitments and my role in them.','أعرف التزامات الفندق في الاستدامة ودوري فيها.'),T('I would recommend this hotel as a good place to work.','أنصح غيري بالعمل في هذا الفندق.')];
+const SCALE=[T('Strongly disagree','غير موافق تماماً'),T('Disagree','غير موافق'),T('Neutral','محايد'),T('Agree','موافق'),T('Strongly agree','موافق تماماً')];
+const GCAT=[T('Sexual harassment','تحرش جنسي'),T('Bullying or abuse','تنمر أو إساءة'),T('Discrimination','تمييز'),T('Child protection concern','خطر على طفل'),T('Health & safety','السلامة والصحة المهنية'),T('Pay, overtime or deductions','الأجر أو الإضافي أو الخصومات'),T('Working hours, rest or leave','ساعات العمل أو الراحة أو الإجازات'),T('Accommodation','السكن'),T('Transport','المواصلات'),T('Staff meals','وجبات العاملين'),T('Unfair treatment by a manager','معاملة غير عادلة من مدير'),T('Environmental or legal concern','مخالفة بيئية أو قانونية'),T('Other','أخرى')];
+const ITYPE=[T('Water leak','تسريب مياه'),T('Energy waste (lights / AC / equipment)','إهدار طاقة (إضاءة / تكييف / أجهزة)'),T('Waste sorting problem','مشكلة في فرز المخلفات'),T('Chemical spill or storage problem','انسكاب أو مشكلة تخزين كيماويات'),T('Safety hazard','خطر على السلامة'),T('Harm to the reef, beach or wildlife','ضرر للشعاب أو الشاطئ أو الكائنات'),T('Idea to save water, energy or plastic','فكرة لتوفير المياه أو الطاقة أو البلاستيك'),T('Community or culture idea','فكرة للمجتمع أو الثقافة'),T('Other','أخرى')];
+const QUIZ=[
+[T('Where do batteries and used lamps go?','أين توضع البطاريات واللمبات المستعملة؟'),[T('General waste','المخلفات العامة'),T('Hazardous-waste box','صندوق المخلفات الخطرة'),T('Food waste','مخلفات الطعام')],1],
+[T('You see a tap dripping in a public toilet. What do you do?','لاحظت حنفية تنقط في حمام عام. ماذا تفعل؟'),[T('Nothing, it is not my department','لا شيء، ليس قسمي'),T('Report it to Engineering at once','أبلغ الصيانة فوراً'),T('Wait until the end of the week','أنتظر لنهاية الأسبوع')],1],
+[T('Can used cooking oil be poured into the drain?','هل يمكن صب زيت الطهي المستعمل في الصرف؟'),[T('Yes, with hot water','نعم، مع ماء ساخن'),T('No – it goes in closed containers to the licensed collector','لا – يوضع في عبوات مغلقة للمتعهد المرخص'),T('Only small amounts','كميات صغيرة فقط')],1],
+[T('A guest wants to take a piece of coral home. What do you say?','نزيل يريد أخذ قطعة من الشعاب المرجانية. ماذا تقول؟'),[T('Politely explain it is not allowed and protects the reef','أشرح بلطف أن ذلك ممنوع لحماية الشعاب'),T('Allow it if it is small','أسمح إذا كانت صغيرة'),T('Say nothing','لا أقول شيئاً')],0],
+[T('Two cleaning chemicals are almost empty. Can you mix them in one bottle?','عبوتان من كيماويات التنظيف قاربتا على الانتهاء. هل يمكن خلطهما في عبوة واحدة؟'),[T('Yes','نعم'),T('Never – mixing chemicals can be dangerous','أبداً – خلط الكيماويات قد يكون خطيراً'),T('Only if the colours match','فقط إذا كان اللون متشابهاً')],1],
+[T('You are worried about how an adult behaves with a child guest. What do you do?','قلق من تصرف شخص بالغ مع طفل من النزلاء. ماذا تفعل؟'),[T('Ignore it','أتجاهل الأمر'),T('Report it at once to my manager, Security or Speak Up (or 126 / 16000 if the child is in danger)','أبلغ فوراً مديري أو الأمن أو "تحدث بأمان" (أو 126 / 16000 إذا كان الطفل في خطر)'),T('Post about it on social media','أنشر الأمر على مواقع التواصل')],1],
+[T('Can you make a complaint anonymously?','هل يمكنك تقديم شكوى بدون اسم؟'),[T('Yes, through Speak Up, and there is no retaliation','نعم، من خلال "تحدث بأمان" بدون أي انتقام'),T('No, never','لا، أبداً'),T('Only through my supervisor','فقط من خلال رئيسي المباشر')],0],
+[T('What is the Tourist Police number?','ما رقم شرطة السياحة؟'),[T('123','123'),T('126','126'),T('180','180')],1]
+];
+const $=s=>document.querySelector(s);
+function t(o){return o[lang]}
+function setLang(l){lang=l;document.body.className=l;document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';render();try{localStorage.setItem('lvstaff_lang',l)}catch(e){}}
+function show(id){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.id===id));window.scrollTo(0,0);if(history.replaceState)history.replaceState(null,'','#'+id)}
+function opts(arr,first){return (first?`<option value="">${first}</option>`:'')+arr.map(o=>`<option value="${o.en}">${o[lang]}</option>`).join('')}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function render(){
+ const cur=(document.querySelector('section.on')||{}).id||'home';
+ $('#nav').innerHTML=SECTIONS.map(s=>`<button data-id="${s[0]}" onclick="show('${s[0]}')">${t(s[1])}</button>`).join('');
+ $('#tiles').innerHTML=SECTIONS.slice(1).map(s=>`<div class="tile" onclick="show('${s[0]}')"><b>${t(s[1])}</b><span>${t(s[2])}</span></div>`).join('');
+ const L=lang==='ar'?1:0;
+ $('#wilist').innerHTML=WI.map(w=>`<details class="dept"><summary>${w[L]}</summary><div class="in"><b>${lang==='ar'?'دائماً':'Always'}</b><ul>${w[2+L].map(x=>`<li>${x}</li>`).join('')}</ul><b>${lang==='ar'?'ممنوع':'Never'}</b><ul class="never">${w[4+L].map(x=>`<li>${x}</li>`).join('')}</ul><span class="tag">${lang==='ar'?'السجلات':'Records'}</span> ${w[6+L]}</div></details>`).join('');
+ $('#rightslist').innerHTML=RIGHTS.map(r=>`<div class="card"><b>${r[0]} ${r[1+L]}</b><p style="margin:6px 0 0">${r[3+L]}</p></div>`).join('');
+ document.querySelectorAll('.deptsel').forEach(s=>{const v=s.value;s.innerHTML=opts(DEPTS,lang==='ar'?'— اختر —':'— Select —');s.value=v});
+ const keepS=[...document.querySelectorAll('#sq input:checked')].map(i=>i.name+'='+i.value);
+ $('#sq').innerHTML=SQ.map((q,i)=>`<div class="q"><b>${i+1}. ${t(q)}</b><div class="scale">${SCALE.map((s,j)=>`<label><input type="radio" name="q${i+1}" value="${j+1}" required>${j+1} – ${t(s)}</label>`).join('')}</div></div>`).join('');
+ keepS.forEach(k=>{const [n,v]=k.split('=');const el=document.querySelector(`#sq input[name="${n}"][value="${v}"]`);if(el)el.checked=true});
+ let g=$('#grvcat').value;$('#grvcat').innerHTML=opts(GCAT,lang==='ar'?'— اختر —':'— Select —');$('#grvcat').value=g;
+ let it=$('#ideatype').value;$('#ideatype').innerHTML=opts(ITYPE,lang==='ar'?'— اختر —':'— Select —');$('#ideatype').value=it;
+ const keepQ=[...document.querySelectorAll('#qq input:checked')].map(i=>i.name+'='+i.value);
+ $('#qq').innerHTML=QUIZ.map((q,i)=>`<div class="q qz"><b>${i+1}. ${t(q[0])}</b><div class="scale">${q[1].map((a,j)=>`<label><input type="radio" name="z${i+1}" value="${j}" required>${t(a)}</label>`).join('')}</div></div>`).join('');
+ keepQ.forEach(k=>{const [n,v]=k.split('=');const el=document.querySelector(`#qq input[name="${n}"][value="${v}"]`);if(el)el.checked=true});
+ show(cur);
+}
+async function post(data){
+ const ctrl=new AbortController();const tm=setTimeout(()=>ctrl.abort(),25000);
+ try{const r=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data),signal:ctrl.signal});const o=await r.json();if(String(o.success)!=='true')throw new Error(o.message||'error');return o}
+ finally{clearTimeout(tm)}
+}
+function msg(id,ok,en,ar){const m=$(id);m.className='msg '+(ok?'ok':'bad');m.innerHTML=lang==='ar'?ar:en}
+function busy(f,b){f.querySelectorAll('button[type=submit]').forEach(x=>x.disabled=b)}
+function fd(f){const o={};new FormData(f).forEach((v,k)=>o[k]=String(v).trim());return o}
+const FAIL=['Sending failed – please check your connection and try again.','تعذر الإرسال – تأكد من الاتصال بالإنترنت وحاول مرة أخرى.'];
+async function sendSurvey(e){e.preventDefault();const f=e.target,d=fd(f);if(d._honey)return false;
+ try{if(localStorage.getItem('lvstaff_survey_'+ROUND)&&!confirm(lang==='ar'?'لقد أرسلت هذا الاستبيان من هذا الجهاز من قبل. هل تريد الإرسال مرة أخرى؟':'You already sent this survey from this device. Send again?'))return false}catch(x){}
+ busy(f,true);
+ try{await post({_form:'staff_survey',round:ROUND,dept:d.dept,gender:d.gender,q:SQ.map((_,i)=>Number(d['q'+(i+1)])),improve:d.improve,lang});
+  try{localStorage.setItem('lvstaff_survey_'+ROUND,'1')}catch(x){}
+  f.reset();msg('#mSurvey',true,'Thank you! Your answers were received anonymously.','شكراً لك! تم استلام إجاباتك بدون اسم.')}
+ catch(x){msg('#mSurvey',false,FAIL[0],FAIL[1])}finally{busy(f,false)}return false}
+async function sendGrv(e){e.preventDefault();const f=e.target,d=fd(f);if(d._honey)return false;busy(f,true);
+ try{const o=await post({_form:'grievance',category:d.category,dept:d.dept,where:d.where,when:d.when,description:d.description,outcome:d.outcome,anonymous:d.anonymous,contact:d.anonymous==='Yes'?'':d.contact,lang});
+  f.reset();$('#who').style.display='none';
+  msg('#mGrv',true,`Your complaint was received confidentially. Your case code is <br><span class="code">${esc(o.code)}</span><br>Write it down or take a screenshot – you need it to check the answer.`,`تم استلام شكواك بسرية. رقم الحالة الخاص بك هو <br><span class="code">${esc(o.code)}</span><br>اكتبه أو التقط صورة للشاشة – ستحتاجه لمتابعة الرد.`)}
+ catch(x){msg('#mGrv',false,FAIL[0],FAIL[1])}finally{busy(f,false)}return false}
+async function checkCase(){const c=$('#ccode').value.trim().toUpperCase();if(!/^LV-[A-Z0-9]{8}$/.test(c)){msg('#mCase',false,'Please enter the code exactly as given (LV-XXXXXXXX).','من فضلك اكتب الرقم كما ظهر لك (LV-XXXXXXXX).');return}
+ try{const r=await fetch(ENDPOINT+'?action=status&code='+encodeURIComponent(c));const o=await r.json();
+  if(!o.found){msg('#mCase',false,'No case found with this code.','لا توجد حالة بهذا الرقم.');return}
+  msg('#mCase',true,`<b>Status:</b> ${esc(o.status||'Received')}<br><b>Answer:</b> ${esc(o.response||'Not yet – please check again later.')}`,`<b>الحالة:</b> ${esc(o.status||'Received')}<br><b>الرد:</b> ${esc(o.response||'لم يُرد بعد – تابع لاحقاً.')}`)}
+ catch(x){msg('#mCase',false,FAIL[0],FAIL[1])}}
+async function sendIdea(e){e.preventDefault();const f=e.target,d=fd(f);if(d._honey)return false;busy(f,true);
+ try{await post({_form:'idea',type:d.type,dept:d.dept,location:d.location,description:d.description,name:d.name,lang});f.reset();msg('#mIdea',true,'Thank you! Your report was sent to the Sustainability Manager.','شكراً لك! تم إرسال بلاغك لمدير الاستدامة.')}
+ catch(x){msg('#mIdea',false,FAIL[0],FAIL[1])}finally{busy(f,false)}return false}
+async function sendQuiz(e){e.preventDefault();const f=e.target,d=fd(f);if(d._honey)return false;
+ const wrong=[];let score=0;QUIZ.forEach((q,i)=>{if(Number(d['z'+(i+1)])===q[2])score++;else wrong.push(i+1)});
+ busy(f,true);
+ try{await post({_form:'ack',name:d.name,empid:d.empid,dept:d.dept,score,total:QUIZ.length,confirmed:'Yes',lang});
+  const okTxt=score===QUIZ.length;
+  msg('#mQuiz',true,`Saved in your training record. Score: ${score}/${QUIZ.length}.`+(okTxt?' Excellent!':` Please review question(s) ${wrong.join(', ')} with your supervisor.`),`تم الحفظ في سجل تدريبك. النتيجة: ${score}/${QUIZ.length}.`+(okTxt?' ممتاز!':` من فضلك راجع السؤال/الأسئلة ${wrong.join('، ')} مع رئيسك المباشر.`));f.reset()}
+ catch(x){msg('#mQuiz',false,FAIL[0],FAIL[1])}finally{busy(f,false)}return false}
+(function(){let l='ar';try{l=localStorage.getItem('lvstaff_lang')||'ar'}catch(e){}
+ const h=(location.hash||'').slice(1);setLang(l);show(SECTIONS.some(s=>s[0]===h)?h:'home')})();
+</script>
+</body>
+</html>
