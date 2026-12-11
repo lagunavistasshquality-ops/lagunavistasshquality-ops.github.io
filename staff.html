@@ -65,6 +65,9 @@ html,body{overflow-x:hidden;max-width:100%}form.card{position:relative}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
 .qz{margin:10px 0}.qz .scale label{border-radius:10px}
 @media print{nav,header .lang,.btn{display:none}}
+button.tile{width:100%;text-align:start;font:inherit;color:inherit;display:block}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.tile:focus-visible{box-shadow:0 0 0 3px var(--gold)}
 </style>
 </head>
 <body class="ar">
@@ -319,7 +322,7 @@ function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','
 function render(){
  const cur=(document.querySelector('section.on')||{}).id||'home';
  $('#nav').innerHTML=SECTIONS.map(s=>`<button data-id="${s[0]}" onclick="show('${s[0]}')">${t(s[1])}</button>`).join('');
- $('#tiles').innerHTML=SECTIONS.slice(1).map(s=>`<div class="tile" onclick="show('${s[0]}')"><b>${t(s[1])}</b><span>${t(s[2])}</span></div>`).join('');
+ $('#tiles').innerHTML=SECTIONS.slice(1).map(s=>`<button type="button" class="tile" onclick="show('${s[0]}')"><b>${t(s[1])}</b><span>${t(s[2])}</span></button>`).join('');
  const L=lang==='ar'?1:0;
  $('#wilist').innerHTML=WI.map(w=>`<details class="dept"><summary>${w[L]}</summary><div class="in"><b>${lang==='ar'?'دائماً':'Always'}</b><ul>${w[2+L].map(x=>`<li>${x}</li>`).join('')}</ul><b>${lang==='ar'?'ممنوع':'Never'}</b><ul class="never">${w[4+L].map(x=>`<li>${x}</li>`).join('')}</ul><span class="tag">${lang==='ar'?'السجلات':'Records'}</span> ${w[6+L]}</div></details>`).join('');
  $('#rightslist').innerHTML=RIGHTS.map(r=>`<div class="card"><b>${r[0]} ${r[1+L]}</b><p style="margin:6px 0 0">${r[3+L]}</p></div>`).join('');
