@@ -130,6 +130,10 @@ html[dir=rtl] .ptag{letter-spacing:0}
 .plist .n{width:24px;height:24px;border-radius:50%;background:var(--ice);color:var(--navy);font-weight:800;font-size:12px;display:grid;place-items:center;flex:none;margin-top:1px;border:1px solid #D6DDEA}
 .plist strong{color:var(--navy)}
 .pcard.alert .plist li:last-child{background:#FBF7EF;border:1px solid rgba(139,117,80,.35);border-radius:14px;padding:12px}
+.pdocs{display:grid;gap:10px;padding:0 22px 22px}
+.pdoc{display:flex;align-items:center;gap:10px;border:1px solid var(--gold);border-radius:12px;padding:11px 14px;color:var(--navy);font-weight:700;font-size:14px;text-decoration:none;background:#FBF7EF}
+.pdoc::before{content:"\2193";display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:13px;flex:none}
+.pdoc:hover{background:var(--navy);color:#fff}
 
 /* Distances */
 .dist{background:#fff;border:2px solid rgba(139,117,80,.35);border-radius:26px;overflow:hidden;box-shadow:0 2px 6px -3px rgba(16,43,97,.12)}
@@ -367,6 +371,7 @@ dialog#qr::backdrop{background:rgba(10,28,66,.6);backdrop-filter:blur(3px)}
   </div>
   <nav class="subnav no-print" aria-label="Sections">
     <div class="wrap">
+      <a href="#stay-guide" data-i18n="navGuide">Stay Guide</a>
       <a href="#code-of-conduct" data-i18n="navCode">Code of Conduct</a>
       <a href="#distances" data-i18n="navDist">Wildlife Distances</a>
       <a href="#gstc-survey" data-i18n="navSurvey">Feedback</a>
@@ -391,11 +396,11 @@ dialog#qr::backdrop{background:rgba(10,28,66,.6);backdrop-filter:blur(3px)}
     <div class="hcards">
       <div class="hcard">
         <div class="ic" style="background:var(--gold)"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div>
-        <div><h3 style="color:var(--sand)" data-i18n="cardSmsTitle">GSTC Sustainability Management (SMS)</h3><p data-i18n="cardSmsDesc">Monthly water and energy metering, a single-use plastic reduction programme and protection of the coral reef next to our beach.</p></div>
+        <div><h3 style="color:var(--sand)" data-i18n="cardSmsTitle">GSTC Sustainability Management (SMS)</h3><p data-i18n="cardSmsDesc">Monthly water and energy metering, a single-use plastic reduction programme and protection of the coral reef off our beach.</p></div>
       </div>
       <div class="hcard">
         <div class="ic" style="background:#059669"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-3 4.5-6 7.8-6 11a6 6 0 0012 0c0-3.2-3-6.5-6-11z"/></svg></div>
-        <div><h3 style="color:#A7F3D0" data-i18n="cardEvTitle">Treated Water for Our Gardens</h3><p data-i18n="cardEvDesc">All hotel wastewater is treated in our own licensed treatment plant, and the treated water is reused to irrigate our gardens instead of fresh water.</p></div>
+        <div><h3 style="color:#A7F3D0" data-i18n="cardEvTitle">Treated Water for Our Gardens</h3><p data-i18n="cardEvDesc">All hotel wastewater is treated in our own treatment plant, and the treated water is reused to irrigate our gardens instead of fresh water.</p></div>
       </div>
       <div class="hcard child">
         <div class="ic num">16000</div>
@@ -486,6 +491,132 @@ dialog#qr::backdrop{background:rgba(10,28,66,.6);backdrop-filter:blur(3px)}
           <li><span class="n">2</span><p data-item="pillarD2"></p></li>
           <li><span class="n">3</span><p data-item="pillarD3"></p></li>
           <li><span class="n">4</span><p data-item="pillarD4"></p></li>
+        </ol>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= STAY GUIDE ================= -->
+  <section id="stay-guide" class="block">
+    <div class="shead">
+      <div>
+        <div class="eyebrow" data-i18n="guideEyebrow">RESPONSIBLE TRAVEL GUIDE • LAGUNA VISTA &amp; LAGUNA CLUB</div>
+        <h2 data-i18n="guideTitle">Your Responsible Stay Guide</h2>
+      </div>
+      <p data-i18n="guideSubtitle">Our commitments, simple habits during your stay, our shops and services, and how to reach us.</p>
+    </div>
+    <div class="pillars">
+      <article class="pcard gcard">
+        <div class="phead">
+          <div><div class="ptag" data-i18n="G1Tag">PICKALBATROS GROUP &amp; LAGUNA VISTA POLICY</div><h3 data-i18n="G1Title">Our Sustainability Commitment</h3></div>
+          <div class="pic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div>
+        </div>
+        <ol class="plist">
+          <li><span class="n">1</span><p data-item="G1_1">Our policy: Pickalbatros Laguna Vista Hotel and its Laguna Club extension follow the Pickalbatros Group sustainability policy and our own hotel policy, which cover environment, people, community, culture and safety.</p></li>
+          <li><span class="n">2</span><p data-item="G1_2">Environment: We measure and reduce energy and water use, separate waste at source, reuse our treated wastewater for the gardens and reduce single-use plastics step by step.</p></li>
+          <li><span class="n">3</span><p data-item="G1_3">People &amp; community: We respect human rights and Egyptian labour law, give priority to local employment and suppliers, and have zero tolerance of exploitation, harassment and child abuse.</p></li>
+          <li><span class="n">4</span><p data-item="G1_4">Nature &amp; culture: We protect the coral reef, the coastline and the neighbouring Nabq Protected Area, keep no captive wild animals and never sell protected species or antiquities. Read the full policies below.</p></li>
+        </ol>
+        <div class="pdocs">
+          <a class="pdoc" href="policy-laguna-vista.html" target="_blank" rel="noopener" data-i18n="docHotel">Laguna Vista Sustainability Policy</a>
+          <a class="pdoc" href="policy-group-en.html" target="_blank" rel="noopener" data-i18n="docGroupEn">Pickalbatros Group Policy – English</a>
+          <a class="pdoc" href="policy-group-ar.html" target="_blank" rel="noopener" data-i18n="docGroupAr">Pickalbatros Group Policy – Arabic</a>
+        </div>
+      </article>
+      <article class="pcard gcard">
+        <div class="phead">
+          <div><div class="ptag" data-i18n="G2Tag">SMALL ACTIONS, POSITIVE IMPACT</div><h3 data-i18n="G2Title">During Your Stay</h3></div>
+          <div class="pic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3c3 4 6 7.5 6 11a6 6 0 11-12 0c0-3.5 3-7 6-11z"/></svg></div>
+        </div>
+        <ol class="plist">
+          <li><span class="n">1</span><p data-item="G2_1">Reuse towels: Hang towels up to keep using them – the towel-reuse card in your room explains how. Bed linen is changed every day or on request.</p></li>
+          <li><span class="n">2</span><p data-item="G2_2">Save energy: Your key card switches the room power on and off – please take it with you, and switch off the air conditioning when the balcony door is open.</p></li>
+          <li><span class="n">3</span><p data-item="G2_3">Save water: South Sinai is a desert and fresh water is precious – enjoy shorter showers and turn off the tap while brushing.</p></li>
+          <li><span class="n">4</span><p data-item="G2_4">Report leaks: A dripping tap or running toilet? Please tell Housekeeping or Guest Relations.</p></li>
+        </ol>
+      </article>
+      <article class="pcard gcard">
+        <div class="phead">
+          <div><div class="ptag" data-i18n="G3Tag">REDUCE • REUSE • SORT</div><h3 data-i18n="G3Title">Less Waste, Cleaner Shores</h3></div>
+          <div class="pic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M10 11v6m4-6v6M5 7l1 12a2 2 0 002 2h8a2 2 0 002-2l1-12M9 7V4h6v3"/></svg></div>
+        </div>
+        <ol class="plist">
+          <li><span class="n">1</span><p data-item="G3_1">Drinking water: Your room has refillable glass bottles. Please use water from the bars and restaurants with a glass where possible.</p></li>
+          <li><span class="n">2</span><p data-item="G3_2">Beach bars: We serve without plastic cups or straws at the beach bars.</p></li>
+          <li><span class="n">3</span><p data-item="G3_3">Sorting: Our teams separate plastic, glass, metal, paper, food and garden waste behind the scenes – please use the bins provided and ask our team if unsure.</p></li>
+          <li><span class="n">4</span><p data-item="G3_4">Leave only footprints: Take your litter with you on the beach, at sea and in the desert. Even food scraps can harm wildlife.</p></li>
+        </ol>
+      </article>
+      <article class="pcard gcard">
+        <div class="phead">
+          <div><div class="ptag" data-i18n="G4Tag">TASTE EGYPT, RESPONSIBLY</div><h3 data-i18n="G4Title">Food &amp; Dining</h3></div>
+          <div class="pic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 11h18M5 11a7 7 0 0014 0M12 4v3"/></svg></div>
+        </div>
+        <ol class="plist">
+          <li><span class="n">1</span><p data-item="G4_1">Start small: Take a smaller first plate and return for more – less waste and more variety.</p></li>
+          <li><span class="n">2</span><p data-item="G4_2">Try local dishes: Look for Egyptian classics such as ful medames, ta'ameya, koshari, molokhia and om ali.</p></li>
+          <li><span class="n">3</span><p data-item="G4_3">Vegetarian &amp; vegan: Many Egyptian dishes are naturally plant-based – ask our chefs for vegetarian and vegan choices.</p></li>
+          <li><span class="n">4</span><p data-item="G4_4">Allergies: Please tell our team about any allergies or dietary needs.</p></li>
+        </ol>
+      </article>
+      <article class="pcard gcard">
+        <div class="phead">
+          <div><div class="ptag" data-i18n="G5Tag">TRAVEL LIGHTER</div><h3 data-i18n="G5Title">Getting Around</h3></div>
+          <div class="pic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 17a2 2 0 11-4 0 2 2 0 014 0zm12 0a2 2 0 11-4 0 2 2 0 014 0zM4 15V7a2 2 0 012-2h9l5 5v5"/></svg></div>
+        </div>
+        <ol class="plist">
+          <li><span class="n">1</span><p data-item="G5_1">Share the ride: Choose shared airport transfers or shuttles where offered, instead of private cars.</p></li>
+          <li><span class="n">2</span><p data-item="G5_2">Walk the resort: Laguna Vista and Laguna Club share the beach, pools and restaurants – most places are within walking distance.</p></li>
+          <li><span class="n">3</span><p data-item="G5_3">Combine your trips: Plan days out with operators who group guests and use well-maintained vehicles or boats.</p></li>
+          <li><span class="n">4</span><p data-item="G5_4">Electric car charging: A public electric-vehicle charging station is right next to the hotel, at La Strada Mall.</p></li>
+        </ol>
+      </article>
+      <article class="pcard gcard">
+        <div class="phead">
+          <div><div class="ptag" data-i18n="G6Tag">DESTINATION HIGHLIGHTS</div><h3 data-i18n="G6Title">Discover Sharm El Sheikh</h3></div>
+          <div class="pic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0zM15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+        </div>
+        <ol class="plist">
+          <li><span class="n">1</span><p data-item="G6_1">Nabq Protected Area: Right next to the hotel – mangroves, dunes and reefs on the Gulf of Aqaba. Stay on tracks and leave plants and animals undisturbed.</p></li>
+          <li><span class="n">2</span><p data-item="G6_2">Ras Mohammed National Park: Egypt's first national park (1983), at the southern tip of Sinai. Follow ranger instructions and marked routes.</p></li>
+          <li><span class="n">3</span><p data-item="G6_3">Sharm El Sheikh Museum: Egyptian antiquities and the heritage of Sinai. Follow the museum's photography rules.</p></li>
+          <li><span class="n">4</span><p data-item="G6_4">Old Market, Old Sharm: Spices, crafts and cafés – choose authentic local crafts and bargain with a smile.</p></li>
+          <li><span class="n">5</span><p data-item="G6_5">Please note: These places are shown for inspiration only. The hotel does not sell or organise excursions.</p></li>
+        </ol>
+      </article>
+      <article class="pcard gcard">
+        <div class="phead">
+          <div><div class="ptag" data-i18n="G7Tag">TENANTS ON OUR PREMISES</div><h3 data-i18n="G7Title">Hotel Shops &amp; Services</h3></div>
+          <div class="pic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg></div>
+        </div>
+        <ol class="plist">
+          <li><span class="n">1</span><p data-item="G7_1">Shops: Market, Agadir, Bazar, El Bazar, Smoking, Teko, Bahr, Beit El Oud and a clothes shop, next to the hotel car park.</p></li>
+          <li><span class="n">2</span><p data-item="G7_2">Diving centre: Sea Life Sharm operates the diving centre at our beach as an independent company.</p></li>
+          <li><span class="n">3</span><p data-item="G7_3">Spa: The spa is run by Omega Plus as an independent company.</p></li>
+          <li><span class="n">4</span><p data-item="G7_4">Our rule for shops: Every shop has signed our commitment not to sell antiquities, coral, shells, turtle products or other protected wildlife. Please tell Guest Relations if you see such items.</p></li>
+        </ol>
+      </article>
+      <article class="pcard gcard">
+        <div class="phead">
+          <div><div class="ptag" data-i18n="G8Tag">RESPONSIBLE EXCURSIONS</div><h3 data-i18n="G8Title">Before You Book an Excursion</h3></div>
+          <div class="pic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8M14 7h7v7"/></svg></div>
+        </div>
+        <ol class="plist">
+          <li><span class="n">1</span><p data-item="G8_1">Good to know: The hotel does not sell excursions. Trips are run by independent companies – check that the operator is licensed and follows safety and environmental rules.</p></li>
+          <li><span class="n">2</span><p data-item="G8_2">At sea: Stay with your guide, never touch or stand on coral, keep all litter on board and avoid boats that anchor on coral.</p></li>
+          <li><span class="n">3</span><p data-item="G8_3">In the desert: Stay on approved tracks, take all waste back and never chase or feed wildlife.</p></li>
+        </ol>
+      </article>
+      <article class="pcard gcard">
+        <div class="phead">
+          <div><div class="ptag" data-i18n="G9Tag">YOUR VOICE MATTERS</div><h3 data-i18n="G9Title">Speak Up &amp; Contact Us</h3></div>
+          <div class="pic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg></div>
+        </div>
+        <ol class="plist">
+          <li><span class="n">1</span><p data-item="G9_1">Tell us: Environmental or reef damage, wildlife mistreatment, damage to heritage, discrimination or harassment, child-protection concerns, complaints or ideas.</p></li>
+          <li><span class="n">2</span><p data-item="G9_2">Guest Relations: Visit the Guest Relations desk or call the hotel on +20 69 371 0121.</p></li>
+          <li><span class="n">3</span><p data-item="G9_3">By e-mail: lagunavista.ssh_fo@pickalbatros.com – every report is handled respectfully and shared only with those who need it to act.</p></li>
+          <li><span class="n">4</span><p data-item="G9_4">Accessibility: If you need any assistance during your stay, please contact Guest Relations before your arrival so we can prepare.</p></li>
         </ol>
       </article>
     </div>
@@ -1952,6 +2083,67 @@ const LANG_NAMES = { en:'English', ar:'Arabic', ru:'Russian', it:'Italian' };
 const i18n = {
   en: {
     dir:"ltr",
+    G5_4:"Electric car charging: A public electric-vehicle charging station is right next to the hotel, at La Strada Mall.",
+    docHotel:"Laguna Vista Sustainability Policy",
+    docGroupEn:"Pickalbatros Group Policy – English",
+    docGroupAr:"Pickalbatros Group Policy – Arabic",
+    G1_4:"Nature & culture: We protect the coral reef, the coastline and the neighbouring Nabq Protected Area, keep no captive wild animals and never sell protected species or antiquities. Read the full policies below.",
+    navGuide:"Stay Guide",
+    guideEyebrow:"RESPONSIBLE TRAVEL GUIDE • LAGUNA VISTA & LAGUNA CLUB",
+    guideTitle:"Your Responsible Stay Guide",
+    guideSubtitle:"Our commitments, simple habits during your stay, our shops and services, and how to reach us.",
+    G1Title:"Our Sustainability Commitment",
+    G1Tag:"PICKALBATROS GROUP & LAGUNA VISTA POLICY",
+    G1_1:"Our policy: Pickalbatros Laguna Vista Hotel and its Laguna Club extension follow the Pickalbatros Group sustainability policy and our own hotel policy, which cover environment, people, community, culture and safety.",
+    G1_2:"Environment: We measure and reduce energy and water use, separate waste at source, reuse our treated wastewater for the gardens and reduce single-use plastics step by step.",
+    G1_3:"People & community: We respect human rights and Egyptian labour law, give priority to local employment and suppliers, and have zero tolerance of exploitation, harassment and child abuse.",
+    G2Title:"During Your Stay",
+    G2Tag:"SMALL ACTIONS, POSITIVE IMPACT",
+    G2_1:"Reuse towels: Hang towels up to keep using them – the towel-reuse card in your room explains how. Bed linen is changed every day or on request.",
+    G2_2:"Save energy: Your key card switches the room power on and off – please take it with you, and switch off the air conditioning when the balcony door is open.",
+    G2_3:"Save water: South Sinai is a desert and fresh water is precious – enjoy shorter showers and turn off the tap while brushing.",
+    G2_4:"Report leaks: A dripping tap or running toilet? Please tell Housekeeping or Guest Relations.",
+    G3Title:"Less Waste, Cleaner Shores",
+    G3Tag:"REDUCE • REUSE • SORT",
+    G3_1:"Drinking water: Your room has refillable glass bottles. Please use water from the bars and restaurants with a glass where possible.",
+    G3_2:"Beach bars: We serve without plastic cups or straws at the beach bars.",
+    G3_3:"Sorting: Our teams separate plastic, glass, metal, paper, food and garden waste behind the scenes – please use the bins provided and ask our team if unsure.",
+    G3_4:"Leave only footprints: Take your litter with you on the beach, at sea and in the desert. Even food scraps can harm wildlife.",
+    G4Title:"Food & Dining",
+    G4Tag:"TASTE EGYPT, RESPONSIBLY",
+    G4_1:"Start small: Take a smaller first plate and return for more – less waste and more variety.",
+    G4_2:"Try local dishes: Look for Egyptian classics such as ful medames, ta'ameya, koshari, molokhia and om ali.",
+    G4_3:"Vegetarian & vegan: Many Egyptian dishes are naturally plant-based – ask our chefs for vegetarian and vegan choices.",
+    G4_4:"Allergies: Please tell our team about any allergies or dietary needs.",
+    G5Title:"Getting Around",
+    G5Tag:"TRAVEL LIGHTER",
+    G5_1:"Share the ride: Choose shared airport transfers or shuttles where offered, instead of private cars.",
+    G5_2:"Walk the resort: Laguna Vista and Laguna Club share the beach, pools and restaurants – most places are within walking distance.",
+    G5_3:"Combine your trips: Plan days out with operators who group guests and use well-maintained vehicles or boats.",
+    G6Title:"Discover Sharm El Sheikh",
+    G6Tag:"DESTINATION HIGHLIGHTS",
+    G6_1:"Nabq Protected Area: Right next to the hotel – mangroves, dunes and reefs on the Gulf of Aqaba. Stay on tracks and leave plants and animals undisturbed.",
+    G6_2:"Ras Mohammed National Park: Egypt's first national park (1983), at the southern tip of Sinai. Follow ranger instructions and marked routes.",
+    G6_3:"Sharm El Sheikh Museum: Egyptian antiquities and the heritage of Sinai. Follow the museum's photography rules.",
+    G6_4:"Old Market, Old Sharm: Spices, crafts and cafés – choose authentic local crafts and bargain with a smile.",
+    G6_5:"Please note: These places are shown for inspiration only. The hotel does not sell or organise excursions.",
+    G7Title:"Hotel Shops & Services",
+    G7Tag:"TENANTS ON OUR PREMISES",
+    G7_1:"Shops: Market, Agadir, Bazar, El Bazar, Smoking, Teko, Bahr, Beit El Oud and a clothes shop, next to the hotel car park.",
+    G7_2:"Diving centre: Sea Life Sharm operates the diving centre at our beach as an independent company.",
+    G7_3:"Spa: The spa is run by Omega Plus as an independent company.",
+    G7_4:"Our rule for shops: Every shop has signed our commitment not to sell antiquities, coral, shells, turtle products or other protected wildlife. Please tell Guest Relations if you see such items.",
+    G8Title:"Before You Book an Excursion",
+    G8Tag:"RESPONSIBLE EXCURSIONS",
+    G8_1:"Good to know: The hotel does not sell excursions. Trips are run by independent companies – check that the operator is licensed and follows safety and environmental rules.",
+    G8_2:"At sea: Stay with your guide, never touch or stand on coral, keep all litter on board and avoid boats that anchor on coral.",
+    G8_3:"In the desert: Stay on approved tracks, take all waste back and never chase or feed wildlife.",
+    G9Title:"Speak Up & Contact Us",
+    G9Tag:"YOUR VOICE MATTERS",
+    G9_1:"Tell us: Environmental or reef damage, wildlife mistreatment, damage to heritage, discrimination or harassment, child-protection concerns, complaints or ideas.",
+    G9_2:"Guest Relations: Visit the Guest Relations desk or call the hotel on +20 69 371 0121.",
+    G9_3:"By e-mail: lagunavista.ssh_fo@pickalbatros.com – every report is handled respectfully and shared only with those who need it to act.",
+    G9_4:"Accessibility: If you need any assistance during your stay, please contact Guest Relations before your arrival so we can prepare.",
     headerSub:"Sustainability Management System (SMS) • GSTC Aligned",
     printBtn:"Print / Save PDF",
     navCode:"Code of Conduct", navDist:"Wildlife Distances", navSurvey:"Feedback",
@@ -1961,9 +2153,9 @@ const i18n = {
     heroCtaCode:"Explore Guest Code of Conduct",
     heroCtaSurvey:"Take 1-Minute GSTC Survey",
     cardSmsTitle:"GSTC Sustainability Management (SMS)",
-    cardSmsDesc:"Monthly water and energy metering, a single-use plastic reduction programme and protection of the coral reef next to our beach.",
+    cardSmsDesc:"Monthly water and energy metering, a single-use plastic reduction programme and protection of the coral reef off our beach.",
     cardEvTitle:"Treated Water for Our Gardens",
-    cardEvDesc:"All hotel wastewater is treated in our own licensed treatment plant, and the treated water is reused to irrigate our gardens instead of fresh water.",
+    cardEvDesc:"All hotel wastewater is treated in our own treatment plant, and the treated water is reused to irrigate our gardens instead of fresh water.",
     cardChildTitle:"Child Safeguarding & Egypt Helpline (16000)",
     cardChildDesc:"Strict zero-tolerance policy against child labor or exploitation (PAB-LV-P-01). Report any concern immediately to Management or Egypt's 24/7 Toll-Free NCCM Helpline: 16000.",
     statPillars:"Code of Conduct pillars", statLangs:"Languages", statHelpline:"Child Helpline (24/7, free)", statEv:"Gardens irrigated with treated water",
@@ -2041,6 +2233,67 @@ const i18n = {
 
   ar: {
     dir:"rtl",
+    G5_4:"شحن السيارات الكهربائية: توجد محطة شحن عامة للسيارات الكهربائية بجوار الفندق مباشرة عند مول لا سترادا.",
+    docHotel:"سياسة الاستدامة لفندق لاجونا فيستا",
+    docGroupEn:"سياسة مجموعة بيك ألباتروس – إنجليزي",
+    docGroupAr:"سياسة مجموعة بيك ألباتروس – عربي",
+    G1_4:"الطبيعة والثقافة: نحمي الشعاب المرجانية والساحل ومحمية نبق المجاورة، ولا نحتفظ بحيوانات برية في الأسر، ولا نبيع الكائنات المحمية أو الآثار. اقرأ السياسات كاملة من الأزرار بالأسفل.",
+    navGuide:"دليل الإقامة",
+    guideEyebrow:"دليل السفر المسؤول • لاجونا فيستا ولاجونا كلوب",
+    guideTitle:"دليلك لإقامة مسؤولة",
+    guideSubtitle:"التزاماتنا، وعادات بسيطة خلال إقامتك، ومحلاتنا وخدماتنا، وطرق التواصل معنا.",
+    G1Title:"التزامنا بالاستدامة",
+    G1Tag:"سياسة مجموعة بيك ألباتروس وفندق لاجونا فيستا",
+    G1_1:"سياستنا: يلتزم فندق بيك ألباتروس لاجونا فيستا وامتداده لاجونا كلوب بسياسة الاستدامة لمجموعة بيك ألباتروس وبسياسة الفندق، وتشمل البيئة والعاملين والمجتمع والثقافة والسلامة.",
+    G1_2:"البيئة: نقيس استهلاك الطاقة والمياه ونعمل على خفضه، ونفصل المخلفات من المصدر، ونعيد استخدام مياه الصرف المعالجة في ري الحدائق، ونقلل البلاستيك أحادي الاستخدام خطوة بخطوة.",
+    G1_3:"العاملون والمجتمع: نحترم حقوق الإنسان وقانون العمل المصري، ونعطي الأولوية للتوظيف والموردين المحليين، ولا نتسامح مطلقًا مع الاستغلال أو التحرش أو الإساءة إلى الأطفال.",
+    G2Title:"خلال إقامتك",
+    G2Tag:"خطوات صغيرة وأثر إيجابي",
+    G2_1:"أعد استخدام المناشف: علّق المناشف لتستخدمها مرة أخرى – بطاقة إعادة استخدام المناشف في غرفتك توضح ذلك. تُغيَّر مفارش الأسرّة يوميًا أو حسب الطلب.",
+    G2_2:"وفّر الطاقة: بطاقة الغرفة تشغّل الكهرباء وتفصلها – خذها معك عند الخروج، وأطفئ التكييف عندما يكون باب البلكونة مفتوحًا.",
+    G2_3:"وفّر المياه: جنوب سيناء منطقة صحراوية والمياه العذبة ثمينة – استمتع باستحمام أقصر وأغلق الصنبور أثناء تنظيف الأسنان.",
+    G2_4:"أبلغ عن التسريبات: صنبور يقطر أو سيفون يعمل باستمرار؟ أخبر الإشراف الداخلي أو علاقات النزلاء.",
+    G3Title:"مخلفات أقل وشواطئ أنظف",
+    G3Tag:"قلّل • أعد الاستخدام • افصل",
+    G3_1:"مياه الشرب: في غرفتك زجاجات زجاجية قابلة لإعادة الملء. استخدم المياه من البارات والمطاعم بالكوب كلما أمكن.",
+    G3_2:"بارات الشاطئ: نقدم المشروبات في بارات الشاطئ بدون أكواب أو شفاطات بلاستيكية.",
+    G3_3:"الفصل: تفصل فرقنا البلاستيك والزجاج والمعادن والورق ومخلفات الطعام والحدائق – استخدم الصناديق المتاحة واسأل فريقنا إذا لم تكن متأكدًا.",
+    G3_4:"لا تترك إلا آثار أقدامك: خذ مخلفاتك معك على الشاطئ وفي البحر وفي الصحراء، فحتى بقايا الطعام قد تضر بالحياة البرية.",
+    G4Title:"الطعام والمطاعم",
+    G4Tag:"تذوّق مصر بمسؤولية",
+    G4_1:"ابدأ بكمية صغيرة: خذ طبقًا أول صغيرًا وعُد للمزيد – هدر أقل وتنوع أكبر.",
+    G4_2:"جرّب الأطباق المحلية: ابحث عن الأطباق المصرية مثل الفول المدمس والطعمية والكشري والملوخية وأم علي.",
+    G4_3:"نباتي وفيجن: كثير من الأطباق المصرية نباتية بطبيعتها – اسأل الطهاة عن الخيارات النباتية.",
+    G4_4:"الحساسية: أخبر فريقنا بأي حساسية أو احتياجات غذائية.",
+    G5Title:"التنقل",
+    G5Tag:"سافر بأثر أخف",
+    G5_1:"شارك الرحلة: اختر خدمات النقل المشتركة من وإلى المطار عند توفرها بدلاً من السيارات الخاصة.",
+    G5_2:"تجوّل سيرًا: يتشارك لاجونا فيستا ولاجونا كلوب الشاطئ وحمامات السباحة والمطاعم – ومعظم الأماكن على مسافة قريبة سيرًا.",
+    G5_3:"اجمع رحلاتك: خطط ليوم خارج الفندق مع شركات تجمع النزلاء وتستخدم مركبات أو قوارب جيدة الصيانة.",
+    G6Title:"اكتشف شرم الشيخ",
+    G6Tag:"أبرز معالم الوجهة",
+    G6_1:"محمية نبق: بجوار الفندق مباشرة – أشجار المانجروف والكثبان والشعاب على خليج العقبة. التزم بالمسارات ولا تزعج النباتات والحيوانات.",
+    G6_2:"محمية رأس محمد: أول محمية طبيعية في مصر (1983) في الطرف الجنوبي لسيناء. اتبع تعليمات الحراس والمسارات المحددة.",
+    G6_3:"متحف شرم الشيخ: آثار مصرية وتراث سيناء. التزم بقواعد التصوير في المتحف.",
+    G6_4:"السوق القديم بشرم القديمة: توابل وحرف ومقاهٍ – اختر الحرف المحلية الأصلية وفاصل بابتسامة.",
+    G6_5:"ملاحظة: هذه الأماكن للإلهام فقط. الفندق لا يبيع ولا ينظم رحلات.",
+    G7Title:"محلات وخدمات الفندق",
+    G7Tag:"المستأجرون داخل الفندق",
+    G7_1:"المحلات: ماركت، أغادير، بازار، البازار، سموكينج، تيكو، بحر، بيت العود ومحل ملابس، بجوار جراج الفندق.",
+    G7_2:"مركز الغوص: يدير مركز الغوص على شاطئنا شركة Sea Life Sharm كشركة مستقلة.",
+    G7_3:"السبا: تدير السبا شركة Omega Plus كشركة مستقلة.",
+    G7_4:"قاعدتنا للمحلات: وقّع كل محل على التزام بعدم بيع الآثار أو الشعاب المرجانية أو الأصداف أو منتجات السلاحف أو أي كائنات محمية. أبلغ علاقات النزلاء إذا رأيت مثل هذه المنتجات.",
+    G8Title:"قبل حجز رحلة",
+    G8Tag:"رحلات مسؤولة",
+    G8_1:"معلومة مهمة: الفندق لا يبيع رحلات. تُنظَّم الرحلات من شركات مستقلة – تأكد أن الشركة مرخّصة وتلتزم بقواعد السلامة والبيئة.",
+    G8_2:"في البحر: ابقَ مع المرشد، ولا تلمس الشعاب أو تقف عليها، واحتفظ بالمخلفات على القارب، وتجنب القوارب التي ترسو على الشعاب.",
+    G8_3:"في الصحراء: التزم بالمسارات المعتمدة، وأعد كل المخلفات معك، ولا تطارد الحيوانات البرية أو تطعمها.",
+    G9Title:"أبلغنا وتواصل معنا",
+    G9Tag:"صوتك مهم",
+    G9_1:"أخبرنا عن: الإضرار بالبيئة أو الشعاب، أو سوء معاملة الحيوانات، أو الإضرار بالتراث، أو التمييز أو التحرش، أو أي قلق يخص حماية الأطفال، أو شكوى أو فكرة.",
+    G9_2:"علاقات النزلاء: تفضّل إلى مكتب علاقات النزلاء أو اتصل بالفندق على ‎+20 69 371 0121.",
+    G9_3:"بالبريد الإلكتروني: lagunavista.ssh_fo@pickalbatros.com – نتعامل مع كل بلاغ باحترام ولا نشاركه إلا مع من يحتاجه لاتخاذ إجراء.",
+    G9_4:"إمكانية الوصول: إذا احتجت أي مساعدة خلال إقامتك، تواصل مع علاقات النزلاء قبل وصولك حتى نستعد.",
     headerSub:"نظام إدارة الاستدامة (SMS) • متوافق مع معايير GSTC",
     printBtn:"طباعة / حفظ PDF",
     navCode:"مدونة السلوك", navDist:"مسافات المشاهدة", navSurvey:"التقييم",
@@ -2050,9 +2303,9 @@ const i18n = {
     heroCtaCode:"استكشف مدونة سلوك النزلاء",
     heroCtaSurvey:"شارك في استبيان الاستدامة (دقيقة واحدة)",
     cardSmsTitle:"نظام إدارة الاستدامة (GSTC SMS)",
-    cardSmsDesc:"قياس شهري لاستهلاك المياه والطاقة، وبرنامج لتقليل البلاستيك أحادي الاستخدام، وحماية الشعاب المرجانية المجاورة لشاطئنا.",
+    cardSmsDesc:"قياس شهري لاستهلاك المياه والطاقة، وبرنامج لتقليل البلاستيك أحادي الاستخدام، وحماية الشعاب المرجانية في البحر أمام شاطئنا.",
     cardEvTitle:"مياه معالجة لري حدائقنا",
-    cardEvDesc:"تُعالَج جميع مياه الصرف في محطة المعالجة المرخصة الخاصة بالفندق، ويُعاد استخدام المياه المعالجة في ري الحدائق بدلاً من المياه العذبة.",
+    cardEvDesc:"تُعالَج جميع مياه الصرف في محطة المعالجة الخاصة بالفندق، ويُعاد استخدام المياه المعالجة في ري الحدائق بدلاً من المياه العذبة.",
     cardChildTitle:"حماية الطفل وخط النجدة المجاني (16000)",
     cardChildDesc:"سياسة عدم تسامح مطلق تجاه عمالة الأطفال أو استغلالهم (PAB-LV-P-01). يُرجى إبلاغ إدارة الفندق فوراً أو الاتصال بخط نجدة الطفل المجاني في مصر: 16000.",
     statPillars:"ركائز مدونة السلوك", statLangs:"لغات", statHelpline:"خط نجدة الطفل (مجاني 24/7)", statEv:"ري الحدائق بالمياه المعالجة",
@@ -2130,6 +2383,67 @@ const i18n = {
 
   ru: {
     dir:"ltr",
+    G5_4:"Зарядка электромобилей: общественная зарядная станция для электромобилей находится прямо рядом с отелем, у торгового центра La Strada.",
+    docHotel:"Политика устойчивого развития Laguna Vista",
+    docGroupEn:"Политика группы Pickalbatros – английский",
+    docGroupAr:"Политика группы Pickalbatros – арабский",
+    G1_4:"Природа и культура: мы защищаем коралловый риф, побережье и соседний заповедник Набк, не содержим диких животных в неволе и никогда не продаём охраняемые виды или древности. Полные тексты политик – по кнопкам ниже.",
+    navGuide:"Гид по отдыху",
+    guideEyebrow:"ГИД ОТВЕТСТВЕННОГО ПУТЕШЕСТВЕННИКА • LAGUNA VISTA И LAGUNA CLUB",
+    guideTitle:"Ваш гид по ответственному отдыху",
+    guideSubtitle:"Наши обязательства, простые привычки во время отдыха, наши магазины и услуги и как с нами связаться.",
+    G1Title:"Наши обязательства в области устойчивого развития",
+    G1Tag:"ПОЛИТИКА ГРУППЫ PICKALBATROS И ОТЕЛЯ LAGUNA VISTA",
+    G1_1:"Наша политика: Pickalbatros Laguna Vista Hotel и его часть Laguna Club следуют политике устойчивого развития группы Pickalbatros и собственной политике отеля, охватывающим окружающую среду, людей, местное сообщество, культуру и безопасность.",
+    G1_2:"Окружающая среда: мы измеряем и снижаем потребление энергии и воды, сортируем отходы в месте их образования, используем очищенные сточные воды для полива садов и шаг за шагом сокращаем одноразовый пластик.",
+    G1_3:"Люди и сообщество: мы уважаем права человека и трудовое законодательство Египта, отдаём приоритет местным сотрудникам и поставщикам и не терпим эксплуатации, домогательств и насилия над детьми.",
+    G2Title:"Во время отдыха",
+    G2Tag:"МАЛЕНЬКИЕ ШАГИ – БОЛЬШОЙ ЭФФЕКТ",
+    G2_1:"Повторное использование полотенец: повесьте полотенца, чтобы использовать их снова – об этом рассказывает карточка в вашем номере. Постельное бельё меняется каждый день или по запросу.",
+    G2_2:"Экономия энергии: ключ-карта включает и выключает электричество в номере – берите её с собой и выключайте кондиционер при открытой двери на балкон.",
+    G2_3:"Экономия воды: Южный Синай – пустыня, и пресная вода здесь драгоценна. Принимайте душ короче и закрывайте кран, когда чистите зубы.",
+    G2_4:"Сообщайте о протечках: капает кран или течёт унитаз? Сообщите службе Housekeeping или Guest Relations.",
+    G3Title:"Меньше отходов – чище берег",
+    G3Tag:"СОКРАЩАЙТЕ • ИСПОЛЬЗУЙТЕ ПОВТОРНО • СОРТИРУЙТЕ",
+    G3_1:"Питьевая вода: в вашем номере есть многоразовые стеклянные бутылки. По возможности пейте воду в барах и ресторанах из стакана.",
+    G3_2:"Пляжные бары: в пляжных барах мы не используем пластиковые стаканы и трубочки.",
+    G3_3:"Сортировка: наши сотрудники разделяют пластик, стекло, металл, бумагу, пищевые и садовые отходы – пользуйтесь предоставленными урнами и спрашивайте наш персонал, если не уверены.",
+    G3_4:"Оставляйте только следы: забирайте мусор с собой на пляже, в море и в пустыне. Даже остатки еды могут навредить животным.",
+    G4Title:"Питание",
+    G4Tag:"ПРОБУЙТЕ ЕГИПЕТ ОТВЕТСТВЕННО",
+    G4_1:"Начинайте с малого: возьмите небольшую первую порцию и подойдите ещё – меньше отходов и больше разнообразия.",
+    G4_2:"Попробуйте местные блюда: египетская классика – фуль медамес, тамейя, кошари, молохия и ом али.",
+    G4_3:"Вегетарианские и веганские блюда: многие египетские блюда растительные – спросите наших поваров о вегетарианском и веганском выборе.",
+    G4_4:"Аллергия: пожалуйста, сообщите нам о любой аллергии или особенностях питания.",
+    G5Title:"Передвижение",
+    G5Tag:"ПУТЕШЕСТВУЙТЕ ЛЕГЧЕ",
+    G5_1:"Совместные поездки: выбирайте групповые трансферы и шаттлы, где они есть, вместо частных автомобилей.",
+    G5_2:"Пешком по отелю: Laguna Vista и Laguna Club делят пляж, бассейны и рестораны – большинство мест в пешей доступности.",
+    G5_3:"Объединяйте поездки: выбирайте операторов, которые объединяют гостей и используют исправные автомобили и лодки.",
+    G6Title:"Откройте Шарм-эль-Шейх",
+    G6Tag:"ДОСТОПРИМЕЧАТЕЛЬНОСТИ",
+    G6_1:"Заповедник Набк: совсем рядом с отелем – мангры, дюны и рифы на берегу залива Акаба. Не сходите с троп и не тревожьте растения и животных.",
+    G6_2:"Национальный парк Рас-Мохаммед: первый национальный парк Египта (1983) на южной оконечности Синая. Следуйте указаниям рейнджеров и маршрутам.",
+    G6_3:"Музей Шарм-эль-Шейха: египетские древности и наследие Синая. Соблюдайте правила фотосъёмки музея.",
+    G6_4:"Старый рынок, Старый Шарм: специи, ремёсла и кафе – выбирайте подлинные местные изделия и торгуйтесь с улыбкой.",
+    G6_5:"Обратите внимание: эти места указаны только для вдохновения. Отель не продаёт и не организует экскурсии.",
+    G7Title:"Магазины и услуги отеля",
+    G7Tag:"АРЕНДАТОРЫ НА ТЕРРИТОРИИ",
+    G7_1:"Магазины: Market, Agadir, Bazar, El Bazar, Smoking, Teko, Bahr, Beit El Oud и магазин одежды – рядом с парковкой отеля.",
+    G7_2:"Дайвинг-центр: дайвинг-центр на нашем пляже работает как независимая компания Sea Life Sharm.",
+    G7_3:"Спа: спа-центром управляет независимая компания Omega Plus.",
+    G7_4:"Наше правило для магазинов: каждый магазин подписал обязательство не продавать древности, кораллы, раковины, изделия из черепах и другие охраняемые виды. Если вы увидите такие товары, сообщите в Guest Relations.",
+    G8Title:"Перед бронированием экскурсии",
+    G8Tag:"ОТВЕТСТВЕННЫЕ ЭКСКУРСИИ",
+    G8_1:"Полезно знать: отель не продаёт экскурсии. Их проводят независимые компании – проверьте, что оператор имеет лицензию и соблюдает правила безопасности и охраны природы.",
+    G8_2:"В море: держитесь рядом с гидом, не трогайте кораллы и не вставайте на них, оставляйте мусор на борту и избегайте лодок, бросающих якорь на кораллы.",
+    G8_3:"В пустыне: держитесь разрешённых маршрутов, забирайте весь мусор и никогда не преследуйте и не кормите животных.",
+    G9Title:"Сообщите нам и свяжитесь с нами",
+    G9Tag:"ВАШЕ МНЕНИЕ ВАЖНО",
+    G9_1:"Сообщайте нам о: вреде природе или рифу, жестоком обращении с животными, повреждении наследия, дискриминации или домогательствах, угрозах детям, жалобах или идеях.",
+    G9_2:"Guest Relations: обратитесь к стойке Guest Relations или позвоните в отель: +20 69 371 0121.",
+    G9_3:"По электронной почте: lagunavista.ssh_fo@pickalbatros.com – каждое обращение рассматривается уважительно и передаётся только тем, кто должен принять меры.",
+    G9_4:"Доступность: если вам потребуется помощь во время отдыха, свяжитесь с Guest Relations до прибытия, чтобы мы могли подготовиться.",
     headerSub:"Система управления устойчивым развитием (SMS) • Стандарты GSTC",
     printBtn:"Печать / PDF",
     navCode:"Правила поведения", navDist:"Дистанции", navSurvey:"Отзыв",
@@ -2139,9 +2453,9 @@ const i18n = {
     heroCtaCode:"Изучить Правила поведения",
     heroCtaSurvey:"Пройти опрос GSTC (1 мин.)",
     cardSmsTitle:"Управление устойчивым развитием (GSTC SMS)",
-    cardSmsDesc:"Ежемесячный учёт воды и энергии, программа сокращения одноразового пластика и защита кораллового рифа у нашего пляжа.",
+    cardSmsDesc:"Ежемесячный учёт воды и энергии, программа сокращения одноразового пластика и защита кораллового рифа в море у нашего пляжа.",
     cardEvTitle:"Очищенная вода для наших садов",
-    cardEvDesc:"Все сточные воды отеля очищаются на собственных лицензированных очистных сооружениях, а очищенная вода используется для полива садов вместо пресной.",
+    cardEvDesc:"Все сточные воды отеля очищаются на собственных очистных сооружениях, а очищенная вода используется для полива садов вместо пресной.",
     cardChildTitle:"Защита детей и горячая линия Египта (16000)",
     cardChildDesc:"Политика нулевой терпимости к детскому труду и эксплуатации (PAB-LV-P-01). Немедленно сообщайте администрации или по круглосуточной бесплатной горячей линии NCCM: 16000.",
     statPillars:"принципа поведения", statLangs:"языка", statHelpline:"Линия защиты детей (24/7, бесплатно)", statEv:"Полив садов очищенной водой",
@@ -2219,6 +2533,67 @@ const i18n = {
 
   it: {
     dir:"ltr",
+    G5_4:"Ricarica auto elettriche: una stazione pubblica di ricarica per auto elettriche si trova proprio accanto all'hotel, presso il La Strada Mall.",
+    docHotel:"Politica di sostenibilità Laguna Vista",
+    docGroupEn:"Politica del Gruppo Pickalbatros – inglese",
+    docGroupAr:"Politica del Gruppo Pickalbatros – arabo",
+    G1_4:"Natura e cultura: proteggiamo la barriera corallina, la costa e la vicina Area Protetta di Nabq, non teniamo animali selvatici in cattività e non vendiamo mai specie protette o reperti archeologici. Leggi le politiche complete qui sotto.",
+    navGuide:"Guida al soggiorno",
+    guideEyebrow:"GUIDA AL VIAGGIO RESPONSABILE • LAGUNA VISTA E LAGUNA CLUB",
+    guideTitle:"La tua guida per un soggiorno responsabile",
+    guideSubtitle:"I nostri impegni, semplici abitudini durante il soggiorno, i nostri negozi e servizi e come contattarci.",
+    G1Title:"Il nostro impegno per la sostenibilità",
+    G1Tag:"POLITICA DEL GRUPPO PICKALBATROS E DI LAGUNA VISTA",
+    G1_1:"La nostra politica: il Pickalbatros Laguna Vista Hotel e la sua estensione Laguna Club seguono la politica di sostenibilità del Gruppo Pickalbatros e la politica dell'hotel, che riguardano ambiente, persone, comunità, cultura e sicurezza.",
+    G1_2:"Ambiente: misuriamo e riduciamo i consumi di energia e acqua, separiamo i rifiuti alla fonte, riutilizziamo le acque reflue depurate per i giardini e riduciamo passo dopo passo la plastica monouso.",
+    G1_3:"Persone e comunità: rispettiamo i diritti umani e la legge egiziana sul lavoro, diamo priorità all'occupazione e ai fornitori locali e non tolleriamo sfruttamento, molestie o abusi sui minori.",
+    G2Title:"Durante il soggiorno",
+    G2Tag:"PICCOLI GESTI, GRANDE IMPATTO",
+    G2_1:"Riutilizza gli asciugamani: appendili per usarli ancora – la scheda in camera spiega come. La biancheria del letto viene cambiata ogni giorno o su richiesta.",
+    G2_2:"Risparmia energia: la key card accende e spegne la corrente in camera – portala con te e spegni l'aria condizionata quando la porta del balcone è aperta.",
+    G2_3:"Risparmia acqua: il Sinai del Sud è un deserto e l'acqua dolce è preziosa – fai docce più brevi e chiudi il rubinetto mentre ti lavi i denti.",
+    G2_4:"Segnala le perdite: un rubinetto che gocciola o uno scarico che perde? Avvisa l'Housekeeping o il Guest Relations.",
+    G3Title:"Meno rifiuti, spiagge più pulite",
+    G3Tag:"RIDUCI • RIUSA • SEPARA",
+    G3_1:"Acqua da bere: in camera trovi bottiglie di vetro riutilizzabili. Quando possibile, bevi l'acqua di bar e ristoranti con un bicchiere.",
+    G3_2:"Bar in spiaggia: ai bar della spiaggia serviamo senza bicchieri né cannucce di plastica.",
+    G3_3:"Raccolta differenziata: il nostro personale separa plastica, vetro, metallo, carta, rifiuti alimentari e da giardino – usa i contenitori disponibili e chiedi al nostro team in caso di dubbi.",
+    G3_4:"Lascia solo impronte: porta via i tuoi rifiuti in spiaggia, in mare e nel deserto. Anche gli avanzi di cibo possono nuocere agli animali.",
+    G4Title:"Cibo e ristorazione",
+    G4Tag:"ASSAGGIA L'EGITTO IN MODO RESPONSABILE",
+    G4_1:"Inizia con poco: prendi un primo piatto piccolo e torna per altro – meno spreco e più varietà.",
+    G4_2:"Prova i piatti locali: classici egiziani come ful medames, ta'ameya, koshari, molokhia e om ali.",
+    G4_3:"Vegetariano e vegano: molti piatti egiziani sono naturalmente vegetali – chiedi ai nostri chef le opzioni vegetariane e vegane.",
+    G4_4:"Allergie: comunica al nostro team eventuali allergie o esigenze alimentari.",
+    G5Title:"Spostamenti",
+    G5Tag:"VIAGGIA PIÙ LEGGERO",
+    G5_1:"Condividi il viaggio: scegli transfer e navette condivisi, dove disponibili, invece dell'auto privata.",
+    G5_2:"A piedi nel resort: Laguna Vista e Laguna Club condividono spiaggia, piscine e ristoranti – quasi tutto è raggiungibile a piedi.",
+    G5_3:"Combina le uscite: scegli operatori che raggruppano gli ospiti e usano veicoli o barche ben mantenuti.",
+    G6Title:"Scopri Sharm El Sheikh",
+    G6Tag:"LUOGHI DA NON PERDERE",
+    G6_1:"Area Protetta di Nabq: proprio accanto all'hotel – mangrovie, dune e barriere coralline sul Golfo di Aqaba. Resta sui sentieri e non disturbare piante e animali.",
+    G6_2:"Parco Nazionale di Ras Mohammed: il primo parco nazionale d'Egitto (1983), all'estremità meridionale del Sinai. Segui le indicazioni dei ranger e i percorsi segnalati.",
+    G6_3:"Museo di Sharm El Sheikh: antichità egiziane e patrimonio del Sinai. Rispetta le regole del museo sulle fotografie.",
+    G6_4:"Mercato Vecchio, Old Sharm: spezie, artigianato e caffè – scegli artigianato locale autentico e contratta con il sorriso.",
+    G6_5:"Nota: questi luoghi sono indicati solo come ispirazione. L'hotel non vende né organizza escursioni.",
+    G7Title:"Negozi e servizi dell'hotel",
+    G7Tag:"ATTIVITÀ IN LOCAZIONE NELLA STRUTTURA",
+    G7_1:"Negozi: Market, Agadir, Bazar, El Bazar, Smoking, Teko, Bahr, Beit El Oud e un negozio di abbigliamento, accanto al parcheggio dell'hotel.",
+    G7_2:"Centro immersioni: il centro immersioni sulla nostra spiaggia è gestito da Sea Life Sharm, società indipendente.",
+    G7_3:"Spa: la spa è gestita da Omega Plus, società indipendente.",
+    G7_4:"La nostra regola per i negozi: ogni negozio ha firmato l'impegno a non vendere reperti archeologici, coralli, conchiglie, prodotti di tartaruga o altre specie protette. Se vedi questi articoli, avvisa il Guest Relations.",
+    G8Title:"Prima di prenotare un'escursione",
+    G8Tag:"ESCURSIONI RESPONSABILI",
+    G8_1:"Da sapere: l'hotel non vende escursioni. Le gite sono organizzate da società indipendenti – verifica che l'operatore sia autorizzato e rispetti le regole di sicurezza e ambientali.",
+    G8_2:"In mare: resta con la guida, non toccare né calpestare i coralli, tieni i rifiuti a bordo ed evita le barche che ancorano sui coralli.",
+    G8_3:"Nel deserto: resta sulle piste autorizzate, riporta indietro tutti i rifiuti e non inseguire né nutrire gli animali.",
+    G9Title:"Segnalaci e contattaci",
+    G9Tag:"LA TUA VOCE CONTA",
+    G9_1:"Segnalaci: danni all'ambiente o alla barriera corallina, maltrattamento di animali, danni al patrimonio, discriminazioni o molestie, timori per la tutela dei minori, reclami o idee.",
+    G9_2:"Guest Relations: rivolgiti al banco Guest Relations o chiama l'hotel al +20 69 371 0121.",
+    G9_3:"Per e-mail: lagunavista.ssh_fo@pickalbatros.com – ogni segnalazione è trattata con rispetto e condivisa solo con chi deve intervenire.",
+    G9_4:"Accessibilità: se hai bisogno di assistenza durante il soggiorno, contatta il Guest Relations prima dell'arrivo così potremo prepararci.",
     headerSub:"Sistema di Gestione della Sostenibilità (SMS) • Allineato GSTC",
     printBtn:"Stampa / Salva PDF",
     navCode:"Codice di Condotta", navDist:"Distanze Fauna", navSurvey:"Feedback",
@@ -2228,9 +2603,9 @@ const i18n = {
     heroCtaCode:"Esplora il Codice di Condotta",
     heroCtaSurvey:"Partecipa al Sondaggio GSTC (1 min)",
     cardSmsTitle:"Gestione Sostenibile GSTC (SMS)",
-    cardSmsDesc:"Misurazione mensile di acqua ed energia, un programma di riduzione della plastica monouso e tutela della barriera corallina accanto alla nostra spiaggia.",
+    cardSmsDesc:"Misurazione mensile di acqua ed energia, un programma di riduzione della plastica monouso e tutela della barriera corallina al largo della nostra spiaggia.",
     cardEvTitle:"Acqua Depurata per i Nostri Giardini",
-    cardEvDesc:"Tutte le acque reflue dell'hotel sono trattate nel nostro impianto di depurazione autorizzato e l'acqua depurata è riutilizzata per irrigare i giardini al posto dell'acqua dolce.",
+    cardEvDesc:"Tutte le acque reflue dell'hotel sono trattate nel nostro impianto di depurazione e l'acqua depurata è riutilizzata per irrigare i giardini al posto dell'acqua dolce.",
     cardChildTitle:"Tutela dei Minori e Linea Verde Egitto (16000)",
     cardChildDesc:"Politica di tolleranza zero contro il lavoro minorile e lo sfruttamento (PAB-LV-P-01). Segnalare qualsiasi sospetto alla Direzione o al numero gratuito NCCM attivo 24/7: 16000.",
     statPillars:"pilastri del Codice", statLangs:"lingue", statHelpline:"Linea tutela minori (24/7, gratuita)", statEv:"Giardini irrigati con acqua depurata",
@@ -2362,7 +2737,7 @@ function detectLanguage(){
    ========================================================== */
 function filterPillars(sel){
   $$('.tab').forEach(t => t.setAttribute('aria-selected', t.dataset.tab === sel ? 'true' : 'false'));
-  $$('.pcard').forEach(c => { c.hidden = !(sel === 'all' || c.dataset.pillar === sel); });
+  $$('#code-of-conduct .pcard').forEach(c => { c.hidden = !(sel === 'all' || c.dataset.pillar === sel); });
 }
 
 /* ==========================================================
