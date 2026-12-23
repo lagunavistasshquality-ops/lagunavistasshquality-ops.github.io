@@ -132,6 +132,7 @@ button.tile{width:100%;text-align:start;font:inherit;color:inherit;display:block
 <section id="survey">
 <h1><span class="en">Staff satisfaction survey</span><span class="ar">استبيان رضا العاملين</span></h1>
 <div class="card note"><span class="en"><b>Anonymous.</b> Do not write your name. Results are reported only as totals; small departments are grouped. It takes about 3 minutes.</span><span class="ar"><b>بدون اسم.</b> لا تكتب اسمك. النتائج تُعرض كمجاميع فقط، والأقسام الصغيرة تُدمج معاً. يستغرق حوالي 3 دقائق.</span></div>
+<div class="card alert" id="surveyClosed" hidden><b><span class="en">The staff survey is closed now.</span><span class="ar">استبيان العاملين مغلق حالياً.</span></b><p style="margin:6px 0 0"><span class="en">It opens only on the first two days of March, June, September and December. Next opening: <b class="sNextEn"></b>.</span><span class="ar">يُفتح فقط في أول يومين من شهور مارس ويونيو وسبتمبر وديسمبر. الفتح القادم: <b class="sNextAr"></b>.</span></p></div>
 <form id="fSurvey" class="card" onsubmit="return sendSurvey(event)">
 <input class="hp" name="_honey" tabindex="-1" autocomplete="off">
 <label><span class="en">Department</span><span class="ar">القسم</span> *</label><select name="dept" required class="deptsel"></select>
@@ -214,10 +215,15 @@ button.tile{width:100%;text-align:start;font:inherit;color:inherit;display:block
 
 <script>
 const ENDPOINT='https://script.google.com/macros/s/AKfycbzjTSfBknZXFM1rmqD3WAis7vFogD7Vu5XeIyT7Twix9fldWOucUV9K0KvnTkIxrQV4vA/exec';
-const ROUND='2026-12';
+const CAIRO=(()=>{try{const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Cairo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const g=k=>Number(p.find(x=>x.type===k).value);return {y:g('year'),m:g('month'),d:g('day')}}catch(e){const n=new Date();return {y:n.getFullYear(),m:n.getMonth()+1,d:n.getDate()}}})();
+/* Staff survey is open only on the first two days of March, June, September and December (Cairo time) */
+const SURVEY_MONTHS=[3,6,9,12];
+const SURVEY_OPEN=SURVEY_MONTHS.includes(CAIRO.m)&&CAIRO.d<=2;
+const ROUND=CAIRO.y+'-'+String(CAIRO.m).padStart(2,'0');
+function surveyNext(){let y=CAIRO.y,m=SURVEY_MONTHS.find(x=>x>CAIRO.m||(x===CAIRO.m&&CAIRO.d<=2));if(!m){m=3;y++}return {y,m}}
 let lang='ar';
 const T=(en,ar)=>({en,ar});
-const SECTIONS=[['home',T('Home','الرئيسية'),''],['sust',T('Sustainability','الاستدامة'),T('Our commitments and what every employee does','التزاماتنا وما يفعله كل موظف')],['wi',T('Work instructions','تعليمات العمل'),T('Your department, step by step','تعليمات قسمك خطوة بخطوة')],['rights',T('My rights','حقوقي'),T('Fair work, safety, equal opportunity','عمل عادل، سلامة، تكافؤ فرص')],['survey',T('Staff survey','استبيان العاملين'),T('Anonymous – 3 minutes','بدون اسم – 3 دقائق')],['speak',T('Speak Up','تحدث بأمان'),T('Confidential complaint','شكوى سرية')],['ideas',T('Ideas & reports','أفكار وبلاغات'),T('Leaks, hazards, ideas','تسريبات، مخاطر، أفكار')],['quiz',T('Quiz & confirm','اختبار وتأكيد'),T('Record your training','سجّل تدريبك')],['emerg',T('Emergency','الطوارئ'),T('Numbers and what to do','الأرقام وماذا تفعل')]];
+const SECTIONS=[['home',T('Home','الرئيسية'),''],['sust',T('Sustainability','الاستدامة'),T('Our commitments and what every employee does','التزاماتنا وما يفعله كل موظف')],['wi',T('Work instructions','تعليمات العمل'),T('Your department, step by step','تعليمات قسمك خطوة بخطوة')],['rights',T('My rights','حقوقي'),T('Fair work, safety, equal opportunity','عمل عادل، سلامة، تكافؤ فرص')],['survey',T('Staff survey','استبيان العاملين'),T('Anonymous – open 1–2 Mar, Jun, Sep, Dec','بدون اسم – متاح أول يومين من مارس ويونيو وسبتمبر وديسمبر')],['speak',T('Speak Up','تحدث بأمان'),T('Confidential complaint','شكوى سرية')],['ideas',T('Ideas & reports','أفكار وبلاغات'),T('Leaks, hazards, ideas','تسريبات، مخاطر، أفكار')],['quiz',T('Quiz & confirm','اختبار وتأكيد'),T('Record your training','سجّل تدريبك')],['emerg',T('Emergency','الطوارئ'),T('Numbers and what to do','الأرقام وماذا تفعل')]];
 const DEPTS=[T('Front Office & Guest Relations','الاستقبال وعلاقات النزلاء'),T('Housekeeping & Public Areas','الإشراف الداخلي والأماكن العامة'),T('Laundry','المغسلة'),T('F&B Service & Bars','خدمة المطاعم والبارات'),T('Kitchen','المطبخ'),T('Stewarding','الستيوارد'),T('Engineering','الصيانة والهندسة'),T('Landscaping','الحدائق'),T('Pools, Beach & Jetty','حمامات السباحة والشاطئ والمرسى'),T('Kids Club & Animation','نادي الأطفال والتنشيط'),T('Security','الأمن'),T('HR & Training','الموارد البشرية والتدريب'),T('Purchasing & Stores','المشتريات والمخازن'),T('Finance, IT & Admin','المالية وتكنولوجيا المعلومات والإدارة'),T('Sales & Marketing','المبيعات والتسويق'),T('Spa','السبا'),T('Laguna Club (all departments)','لاجونا كلوب (كل الأقسام)'),T('Other','أخرى')];
 const WI=[
 ['Engineering','الصيانة والهندسة',
@@ -346,7 +352,7 @@ function msg(id,ok,en,ar){const m=$(id);m.className='msg '+(ok?'ok':'bad');m.inn
 function busy(f,b){f.querySelectorAll('button[type=submit]').forEach(x=>x.disabled=b)}
 function fd(f){const o={};new FormData(f).forEach((v,k)=>o[k]=String(v).trim());return o}
 const FAIL=['Sending failed – please check your connection and try again.','تعذر الإرسال – تأكد من الاتصال بالإنترنت وحاول مرة أخرى.'];
-async function sendSurvey(e){e.preventDefault();const f=e.target,d=fd(f);if(d._honey)return false;
+async function sendSurvey(e){e.preventDefault();if(!SURVEY_OPEN){msg('#mSurvey',false,'The staff survey is closed now. It opens on the first two days of March, June, September and December.','استبيان العاملين مغلق حالياً. يُفتح في أول يومين من مارس ويونيو وسبتمبر وديسمبر.');return false}const f=e.target,d=fd(f);if(d._honey)return false;
  try{if(localStorage.getItem('lvstaff_survey_'+ROUND)&&!confirm(lang==='ar'?'لقد أرسلت هذا الاستبيان من هذا الجهاز من قبل. هل تريد الإرسال مرة أخرى؟':'You already sent this survey from this device. Send again?'))return false}catch(x){}
  busy(f,true);
  try{await post({_form:'staff_survey',round:ROUND,dept:d.dept,gender:d.gender,q:SQ.map((_,i)=>Number(d['q'+(i+1)])),improve:d.improve,lang});
@@ -375,6 +381,17 @@ async function sendQuiz(e){e.preventDefault();const f=e.target,d=fd(f);if(d._hon
  catch(x){msg('#mQuiz',false,FAIL[0],FAIL[1])}finally{busy(f,false)}return false}
 (function(){let l='ar';try{l=localStorage.getItem('lvstaff_lang')||'ar'}catch(e){}
  const h=(location.hash||'').slice(1);setLang(l);show(SECTIONS.some(s=>s[0]===h)?h:'home')})();
+</script>
+
+<script>
+(function(){
+  if(SURVEY_OPEN) return;
+  var f=document.getElementById('fSurvey'), c=document.getElementById('surveyClosed'); if(!f||!c) return;
+  f.hidden=true; f.style.display='none'; c.hidden=false;
+  var n=surveyNext(), en=['January','February','March','April','May','June','July','August','September','October','November','December'], ar=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+  document.querySelectorAll('.sNextEn').forEach(function(e){e.textContent='1–2 '+en[n.m-1]+' '+n.y});
+  document.querySelectorAll('.sNextAr').forEach(function(e){e.textContent='1–2 '+ar[n.m-1]+' '+n.y});
+})();
 </script>
 </body>
 </html>
