@@ -132,6 +132,7 @@ button.tile{width:100%;text-align:start;font:inherit;color:inherit;display:block
 <section id="survey">
 <h1><span class="en">Staff satisfaction survey</span><span class="ar">استبيان رضا العاملين</span></h1>
 <div class="card note"><span class="en"><b>Anonymous.</b> Do not write your name. Results are reported only as totals; small departments are grouped. It takes about 3 minutes.</span><span class="ar"><b>بدون اسم.</b> لا تكتب اسمك. النتائج تُعرض كمجاميع فقط، والأقسام الصغيرة تُدمج معاً. يستغرق حوالي 3 دقائق.</span></div>
+<div class="card note" id="surveySchedule"><b><span class="en">When is the survey open?</span><span class="ar">متى يُفتح الاستبيان؟</span></b><p style="margin:6px 0 0"><span class="en">Four times a year, on <b>1 and 2 March, 1 and 2 June, 1 and 2 September and 1 and 2 December</b>, from <b>12:00 midnight to 11:59 pm</b> (Cairo time). On all other days the survey is closed.</span><span class="ar">أربع مرات في السنة، يومي <b>1 و2 مارس، و1 و2 يونيو، و1 و2 سبتمبر، و1 و2 ديسمبر</b>، من <b>الساعة 12:00 منتصف الليل حتى 11:59 مساءً</b> بتوقيت القاهرة. وفي باقي الأيام يكون الاستبيان مغلقاً.</span></p></div>
 <div class="card alert" id="surveyClosed" hidden><b><span class="en">The staff survey is closed now.</span><span class="ar">استبيان العاملين مغلق حالياً.</span></b><p style="margin:6px 0 0"><span class="en">It opens only on the first two days of March, June, September and December. Next opening: <b class="sNextEn"></b>.</span><span class="ar">يُفتح فقط في أول يومين من شهور مارس ويونيو وسبتمبر وديسمبر. الفتح القادم: <b class="sNextAr"></b>.</span></p></div>
 <form id="fSurvey" class="card" onsubmit="return sendSurvey(event)">
 <input class="hp" name="_honey" tabindex="-1" autocomplete="off">
@@ -215,12 +216,13 @@ button.tile{width:100%;text-align:start;font:inherit;color:inherit;display:block
 
 <script>
 const ENDPOINT='https://script.google.com/macros/s/AKfycbzjTSfBknZXFM1rmqD3WAis7vFogD7Vu5XeIyT7Twix9fldWOucUV9K0KvnTkIxrQV4vA/exec';
-const CAIRO=(()=>{try{const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Cairo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const g=k=>Number(p.find(x=>x.type===k).value);return {y:g('year'),m:g('month'),d:g('day')}}catch(e){const n=new Date();return {y:n.getFullYear(),m:n.getMonth()+1,d:n.getDate()}}})();
+const CAIRO=(()=>{try{const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Cairo',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23'}).formatToParts(new Date());const g=k=>Number(p.find(x=>x.type===k).value);return {y:g('year'),m:g('month'),d:g('day'),h:g('hour')}}catch(e){const n=new Date();return {y:n.getFullYear(),m:n.getMonth()+1,d:n.getDate(),h:n.getHours()}}})();
 /* Staff survey is open only on the first two days of March, June, September and December (Cairo time) */
 const SURVEY_MONTHS=[3,6,9,12];
-const SURVEY_OPEN=SURVEY_MONTHS.includes(CAIRO.m)&&CAIRO.d<=2;
+const SURVEY_FROM_H=0, SURVEY_TO_H=24; /* opening hours, Cairo time: 0–24 = the whole day */
+const SURVEY_OPEN=SURVEY_MONTHS.includes(CAIRO.m)&&CAIRO.d<=2&&CAIRO.h>=SURVEY_FROM_H&&CAIRO.h<SURVEY_TO_H;
 const ROUND=CAIRO.y+'-'+String(CAIRO.m).padStart(2,'0');
-function surveyNext(){let y=CAIRO.y,m=SURVEY_MONTHS.find(x=>x>CAIRO.m||(x===CAIRO.m&&CAIRO.d<=2));if(!m){m=3;y++}return {y,m}}
+function surveyNext(){let y=CAIRO.y,m=SURVEY_MONTHS.find(x=>x>CAIRO.m||(x===CAIRO.m&&CAIRO.d<=2&&CAIRO.h<SURVEY_TO_H));if(!m){m=3;y++}return {y,m}}
 let lang='ar';
 const T=(en,ar)=>({en,ar});
 const SECTIONS=[['home',T('Home','الرئيسية'),''],['sust',T('Sustainability','الاستدامة'),T('Our commitments and what every employee does','التزاماتنا وما يفعله كل موظف')],['wi',T('Work instructions','تعليمات العمل'),T('Your department, step by step','تعليمات قسمك خطوة بخطوة')],['rights',T('My rights','حقوقي'),T('Fair work, safety, equal opportunity','عمل عادل، سلامة، تكافؤ فرص')],['survey',T('Staff survey','استبيان العاملين'),T('Anonymous – open 1–2 Mar, Jun, Sep, Dec','بدون اسم – متاح أول يومين من مارس ويونيو وسبتمبر وديسمبر')],['speak',T('Speak Up','تحدث بأمان'),T('Confidential complaint','شكوى سرية')],['ideas',T('Ideas & reports','أفكار وبلاغات'),T('Leaks, hazards, ideas','تسريبات، مخاطر، أفكار')],['quiz',T('Quiz & confirm','اختبار وتأكيد'),T('Record your training','سجّل تدريبك')],['emerg',T('Emergency','الطوارئ'),T('Numbers and what to do','الأرقام وماذا تفعل')]];
